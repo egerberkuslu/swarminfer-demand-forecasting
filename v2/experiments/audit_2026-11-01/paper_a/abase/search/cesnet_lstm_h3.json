@@ -1,0 +1,61 @@
+{
+  "dataset": "cesnet",
+  "model": "lstm",
+  "horizon": 3,
+  "chosen": {
+    "input_chunk_length": 168,
+    "n_epochs": 10,
+    "batch_size": 64,
+    "lr": 0.001,
+    "patience": 4,
+    "hidden_dim": 64,
+    "n_rnn_layers": 1,
+    "dropout": 0.1
+  },
+  "val_rmse": 0.47351820395106237,
+  "search_space": [
+    {
+      "hidden_dim": 32
+    },
+    {
+      "hidden_dim": 64
+    }
+  ],
+  "all_results": [
+    {
+      "candidate": {
+        "input_chunk_length": 168,
+        "n_epochs": 10,
+        "batch_size": 64,
+        "lr": 0.001,
+        "patience": 4,
+        "hidden_dim": 32,
+        "n_rnn_layers": 1,
+        "dropout": 0.1
+      },
+      "val_rmse": 0.6705332898284299,
+      "fit_s": 1.67197698399832,
+      "predict_s": 0.518059997993987,
+      "n_params": 4513,
+      "status": "ok"
+    },
+    {
+      "candidate": {
+        "input_chunk_length": 168,
+        "n_epochs": 10,
+        "batch_size": 64,
+        "lr": 0.001,
+        "patience": 4,
+        "hidden_dim": 64,
+        "n_rnn_layers": 1,
+        "dropout": 0.1
+      },
+      "val_rmse": 0.47351820395106237,
+      "fit_s": 2.7112252619990613,
+      "predict_s": 0.7710914580093231,
+      "n_params": 17217,
+      "status": "ok"
+    }
+  ],
+  "elapsed_seconds": 5.672838446989772
+}

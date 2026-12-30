@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.2.0
+
+- Adds `v2/experiments/revision_2026-12-07/`: code, tests, frozen selections, series pools and result tables of the registered confirmation round (92 CESNET-TimeSeries24 series) and the registered serving round (60 ServeGen series), with the descriptive development grid and AI inference traces.
+- Adds the registration and the deviation log in `v2/submission/paper_a/contract/`.
+- Updates the repository address and the manuscript status in `README.md` and `CITATION.cff`.
+
 ## v2.1.0
 
 v2.1.0: pre-registered repair rounds 3-7 (accuracy round 5, monitor round 7), K6/K7 fixes

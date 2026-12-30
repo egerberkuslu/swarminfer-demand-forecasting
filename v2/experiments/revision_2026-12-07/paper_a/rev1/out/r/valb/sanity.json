@@ -1,0 +1,54 @@
+{
+ "E1": {
+  "K3_shrinkage_toward_train_mean": {
+   "hi": 0.04487513676411542,
+   "interval": "percentile bootstrap over series stratified by family, 10,000 resamples, seed 20261207 (A2)",
+   "level": 0.975,
+   "lo": -21.99184613203066,
+   "lo_not_above_0": true,
+   "mean": -7.813112834718439,
+   "median_weight": 0.031195315389385136,
+   "median_weight_at_most_0.05": true,
+   "n": 60
+  },
+  "K4": {
+   "hi": -0.19672434280383477,
+   "interval": "percentile bootstrap over series stratified by family, 10,000 resamples, seed 20261207 (A2)",
+   "level": 0.975,
+   "lo": -6.6014372872310805,
+   "lo_not_above_0": true,
+   "mean": -1.94070371207589,
+   "median_weight": 0.001226023580645726,
+   "median_weight_at_most_0.05": true,
+   "n": 60,
+   "verdict": "PASS"
+  }
+ },
+ "E2": {
+  "K3_shrinkage_toward_train_mean": {
+   "hi": -1.9373568388755689,
+   "interval": "percentile bootstrap over series stratified by family, 10,000 resamples, seed 20261207 (A2)",
+   "level": 0.975,
+   "lo": -75.54013187815838,
+   "lo_not_above_0": true,
+   "mean": -30.18406317601033,
+   "median_weight": 0.019048415121608757,
+   "median_weight_at_most_0.05": true,
+   "n": 60
+  },
+  "K4": {
+   "hi": -0.20027179234536324,
+   "interval": "percentile bootstrap over series stratified by family, 10,000 resamples, seed 20261207 (A2)",
+   "level": 0.975,
+   "lo": -8.21273847893075,
+   "lo_not_above_0": true,
+   "mean": -2.352980562932007,
+   "median_weight": 0.0024458643750816817,
+   "median_weight_at_most_0.05": true,
+   "n": 60,
+   "verdict": "PASS"
+  }
+ },
+ "registration": "REPAIR_PREREG_REV1.md 5.6 with D10 (verdict on K4); interval of DEVIATIONS_REV1.md A2",
+ "verdict": "PASS"
+}

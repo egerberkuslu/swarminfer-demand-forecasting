@@ -1,0 +1,34 @@
+{
+ "cells_live_above_chosen": 84,
+ "cells_live_above_equal": 85,
+ "mean_over_cells": {
+  "B_m3_chosen": 6.679500975166201,
+  "B_m3_equal": 7.414100607623668,
+  "B_m3_fixed": 8.021662702691005,
+  "B_m3_live": 8.07402883893076,
+  "B_m4_fixed": 7.769637798707562,
+  "B_m4_live": 6.448738712782316,
+  "G_better": -1.178096719969145,
+  "G_chosen": 1.239929708632912,
+  "G_chosen_w200": 2.0452619862465786,
+  "G_equal": 1.3842287558728916,
+  "G_equal_w200": 2.1222459797037767,
+  "G_m4": -1.8310084658076922,
+  "G_m4_w200": -0.8119898970541988
+ },
+ "members_m3": [
+  "chronos_bolt",
+  "chronos2_zs",
+  "tirex_zs"
+ ],
+ "missing": [],
+ "n_cells": 180,
+ "note": "held-out round R of A2; intervals and the Holm family in analyze_r.py",
+ "registration": "DEVIATIONS_REV1.md A1 (exploratory); C44",
+ "stage": "r",
+ "windows": [
+  60,
+  200
+ ],
+ "worst_cell_G_better": -32.348115095251835
+}

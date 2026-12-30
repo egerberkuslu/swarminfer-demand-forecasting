@@ -1,0 +1,91 @@
+{
+ "E1": {
+  "last_err": {
+   "auc": 0.5730888026247791,
+   "boot_institution_hi": 0.5916395527919381,
+   "boot_institution_lo": 0.5559149321395418,
+   "min_detectable_auc_80": 0.515,
+   "null_hi": 0.5122124823049926,
+   "null_lo": 0.4881169125120956,
+   "null_mean": 0.4999598950190307,
+   "p_one_sided": 0.000999000999000999
+  },
+  "log_ratio": {
+   "auc": 0.5421509918126789,
+   "boot_institution_hi": 0.5697011704484011,
+   "boot_institution_lo": 0.5237152061095803,
+   "min_detectable_auc_80": 0.517,
+   "null_hi": 0.5131418730795886,
+   "null_lo": 0.48572393475782016,
+   "null_mean": 0.5000448008271449,
+   "p_one_sided": 0.000999000999000999
+  },
+  "missing": [],
+  "n_cells": 276,
+  "rmse_exp": {
+   "auc": 0.5152658703321508,
+   "boot_institution_hi": 0.5464954477415576,
+   "boot_institution_lo": 0.4912176801169716,
+   "min_detectable_auc_80": 0.519,
+   "null_hi": 0.5143214431259608,
+   "null_lo": 0.48491352435747137,
+   "null_mean": 0.4998526353224215,
+   "p_one_sided": 0.02197802197802198
+  },
+  "weight": {
+   "auc": 0.5229101863880188,
+   "boot_institution_hi": 0.5383739421909192,
+   "boot_institution_lo": 0.5119623122309658,
+   "min_detectable_auc_80": 0.516,
+   "null_hi": 0.5127065540450231,
+   "null_lo": 0.48592339623232456,
+   "null_mean": 0.49990430620092785,
+   "p_one_sided": 0.001998001998001998
+  }
+ },
+ "E2": {
+  "last_err": {
+   "auc": 0.5762609870131383,
+   "boot_institution_hi": 0.59544597484303,
+   "boot_institution_lo": 0.5589264052223312,
+   "min_detectable_auc_80": 0.516,
+   "null_hi": 0.5120028418660325,
+   "null_lo": 0.4881805784821508,
+   "null_mean": 0.49996038156894745,
+   "p_one_sided": 0.000999000999000999
+  },
+  "log_ratio": {
+   "auc": 0.5410131449049428,
+   "boot_institution_hi": 0.5706772484099669,
+   "boot_institution_lo": 0.521862368814766,
+   "min_detectable_auc_80": 0.518,
+   "null_hi": 0.5137560936796156,
+   "null_lo": 0.48512758445392945,
+   "null_mean": 0.500060543690777,
+   "p_one_sided": 0.000999000999000999
+  },
+  "missing": [],
+  "n_cells": 276,
+  "rmse_exp": {
+   "auc": 0.5115639257808303,
+   "boot_institution_hi": 0.5420596060845121,
+   "boot_institution_lo": 0.4892545367717288,
+   "min_detectable_auc_80": 0.518,
+   "null_hi": 0.514830633305694,
+   "null_lo": 0.48557021492067065,
+   "null_mean": 0.49986398298958923,
+   "p_one_sided": 0.057942057942057944
+  },
+  "weight": {
+   "auc": 0.5222480529539711,
+   "boot_institution_hi": 0.5422695293565629,
+   "boot_institution_lo": 0.5099107131299782,
+   "min_detectable_auc_80": 0.517,
+   "null_hi": 0.5126094786647017,
+   "null_lo": 0.48650540151189897,
+   "null_mean": 0.49997198209231114,
+   "p_one_sided": 0.001998001998001998
+  }
+ },
+ "registration": "DEVIATIONS_REV1.md D12 (exploratory, no decision rule)"
+}

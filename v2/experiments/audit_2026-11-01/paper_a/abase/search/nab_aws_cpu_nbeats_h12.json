@@ -1,0 +1,64 @@
+{
+  "dataset": "nab_aws_cpu",
+  "model": "nbeats",
+  "horizon": 12,
+  "chosen": {
+    "input_chunk_length": 168,
+    "n_epochs": 10,
+    "batch_size": 64,
+    "lr": 0.001,
+    "patience": 4,
+    "num_stacks": 2,
+    "num_blocks": 1,
+    "num_layers": 2,
+    "layer_widths": 64
+  },
+  "val_rmse": 0.7989227005592305,
+  "search_space": [
+    {
+      "num_blocks": 1
+    },
+    {
+      "num_blocks": 2
+    }
+  ],
+  "all_results": [
+    {
+      "candidate": {
+        "input_chunk_length": 168,
+        "n_epochs": 10,
+        "batch_size": 64,
+        "lr": 0.001,
+        "patience": 4,
+        "num_stacks": 2,
+        "num_blocks": 1,
+        "num_layers": 2,
+        "layer_widths": 64
+      },
+      "val_rmse": 0.7989227005592305,
+      "fit_s": 0.581695568995201,
+      "predict_s": 0.1541761149856029,
+      "n_params": 33412,
+      "status": "ok"
+    },
+    {
+      "candidate": {
+        "input_chunk_length": 168,
+        "n_epochs": 10,
+        "batch_size": 64,
+        "lr": 0.001,
+        "patience": 4,
+        "num_stacks": 2,
+        "num_blocks": 2,
+        "num_layers": 2,
+        "layer_widths": 64
+      },
+      "val_rmse": 0.7994490724257811,
+      "fit_s": 0.816146851007943,
+      "predict_s": 0.17106790300749708,
+      "n_params": 66824,
+      "status": "ok"
+    }
+  ],
+  "elapsed_seconds": 1.7235329530085437
+}

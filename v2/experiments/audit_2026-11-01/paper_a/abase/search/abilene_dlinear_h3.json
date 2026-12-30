@@ -1,0 +1,55 @@
+{
+  "dataset": "abilene",
+  "model": "dlinear",
+  "horizon": 3,
+  "chosen": {
+    "input_chunk_length": 168,
+    "n_epochs": 10,
+    "batch_size": 64,
+    "lr": 0.001,
+    "patience": 4,
+    "kernel_size": 13
+  },
+  "val_rmse": 0.2676868694882337,
+  "search_space": [
+    {
+      "kernel_size": 13
+    },
+    {
+      "kernel_size": 25
+    }
+  ],
+  "all_results": [
+    {
+      "candidate": {
+        "input_chunk_length": 168,
+        "n_epochs": 10,
+        "batch_size": 64,
+        "lr": 0.001,
+        "patience": 4,
+        "kernel_size": 13
+      },
+      "val_rmse": 0.2676868694882337,
+      "fit_s": 2.203394076001132,
+      "predict_s": 0.44675504400220234,
+      "n_params": 1014,
+      "status": "ok"
+    },
+    {
+      "candidate": {
+        "input_chunk_length": 168,
+        "n_epochs": 10,
+        "batch_size": 64,
+        "lr": 0.001,
+        "patience": 4,
+        "kernel_size": 25
+      },
+      "val_rmse": 0.2689374830577546,
+      "fit_s": 2.0973903340054676,
+      "predict_s": 0.37392142400494777,
+      "n_params": 1014,
+      "status": "ok"
+    }
+  ],
+  "elapsed_seconds": 5.122063716000412
+}

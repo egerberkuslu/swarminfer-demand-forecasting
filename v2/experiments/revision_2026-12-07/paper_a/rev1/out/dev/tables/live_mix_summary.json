@@ -1,0 +1,34 @@
+{
+ "cells_live_above_chosen": 15,
+ "cells_live_above_equal": 11,
+ "mean_over_cells": {
+  "B_m3_chosen": 2.2802879423037523,
+  "B_m3_equal": 2.717953413426333,
+  "B_m3_fixed": 2.49341124904501,
+  "B_m3_live": 3.152078829866919,
+  "B_m4_fixed": 2.448481857540263,
+  "B_m4_live": 2.3974741402325956,
+  "G_better": -0.4704884675720606,
+  "G_chosen": 0.830700323527744,
+  "G_chosen_w200": 0.970359786465875,
+  "G_equal": 0.47744239128600297,
+  "G_equal_w200": 0.6068952090822006,
+  "G_m4": -0.7825565396591011,
+  "G_m4_w200": -0.37479282446173606
+ },
+ "members_m3": [
+  "chronos_bolt",
+  "chronos2_zs",
+  "tirex_zs"
+ ],
+ "missing": [],
+ "n_cells": 25,
+ "note": "seen before A1 was registered; not evidence for the rule",
+ "registration": "DEVIATIONS_REV1.md A1 (exploratory); C44",
+ "stage": "dev",
+ "windows": [
+  60,
+  200
+ ],
+ "worst_cell_G_better": -3.0022011187681272
+}

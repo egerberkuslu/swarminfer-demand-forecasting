@@ -1,0 +1,6 @@
+{
+ "applies": false,
+ "flag_sd_above_1.5_or_icc_above_0.4": false,
+ "note": "5.8 is not part of round R; its interval is the family-stratified bootstrap of A2",
+ "registration": "DEVIATIONS_REV1.md A2"
+}

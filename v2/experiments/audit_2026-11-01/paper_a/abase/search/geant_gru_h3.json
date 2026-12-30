@@ -1,0 +1,61 @@
+{
+  "dataset": "geant",
+  "model": "gru",
+  "horizon": 3,
+  "chosen": {
+    "input_chunk_length": 168,
+    "n_epochs": 10,
+    "batch_size": 64,
+    "lr": 0.001,
+    "patience": 4,
+    "hidden_dim": 64,
+    "n_rnn_layers": 1,
+    "dropout": 0.1
+  },
+  "val_rmse": 0.16042248201245266,
+  "search_space": [
+    {
+      "hidden_dim": 32
+    },
+    {
+      "hidden_dim": 64
+    }
+  ],
+  "all_results": [
+    {
+      "candidate": {
+        "input_chunk_length": 168,
+        "n_epochs": 10,
+        "batch_size": 64,
+        "lr": 0.001,
+        "patience": 4,
+        "hidden_dim": 32,
+        "n_rnn_layers": 1,
+        "dropout": 0.1
+      },
+      "val_rmse": 0.23802008343673378,
+      "fit_s": 0.8323503029969288,
+      "predict_s": 0.15317634800157975,
+      "n_params": 3393,
+      "status": "ok"
+    },
+    {
+      "candidate": {
+        "input_chunk_length": 168,
+        "n_epochs": 10,
+        "batch_size": 64,
+        "lr": 0.001,
+        "patience": 4,
+        "hidden_dim": 64,
+        "n_rnn_layers": 1,
+        "dropout": 0.1
+      },
+      "val_rmse": 0.16042248201245266,
+      "fit_s": 1.1120301949995337,
+      "predict_s": 0.151319026001147,
+      "n_params": 12929,
+      "status": "ok"
+    }
+  ],
+  "elapsed_seconds": 2.249255777001963
+}

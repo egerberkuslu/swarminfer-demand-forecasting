@@ -1,0 +1,61 @@
+{
+  "dataset": "cesnet",
+  "model": "tcn",
+  "horizon": 6,
+  "chosen": {
+    "input_chunk_length": 168,
+    "n_epochs": 10,
+    "batch_size": 64,
+    "lr": 0.001,
+    "patience": 4,
+    "num_filters": 16,
+    "kernel_size": 3,
+    "dropout": 0.1
+  },
+  "val_rmse": 0.5226017192979716,
+  "search_space": [
+    {
+      "num_filters": 16
+    },
+    {
+      "num_filters": 32
+    }
+  ],
+  "all_results": [
+    {
+      "candidate": {
+        "input_chunk_length": 168,
+        "n_epochs": 10,
+        "batch_size": 64,
+        "lr": 0.001,
+        "patience": 4,
+        "num_filters": 16,
+        "kernel_size": 3,
+        "dropout": 0.1
+      },
+      "val_rmse": 0.5226017192979716,
+      "fit_s": 11.406758081997395,
+      "predict_s": 0.5330286190001061,
+      "n_params": 8002,
+      "status": "ok"
+    },
+    {
+      "candidate": {
+        "input_chunk_length": 168,
+        "n_epochs": 10,
+        "batch_size": 64,
+        "lr": 0.001,
+        "patience": 4,
+        "num_filters": 32,
+        "kernel_size": 3,
+        "dropout": 0.1
+      },
+      "val_rmse": 0.5794877271161167,
+      "fit_s": 15.363007166000898,
+      "predict_s": 1.1423437949997606,
+      "n_params": 31362,
+      "status": "ok"
+    }
+  ],
+  "elapsed_seconds": 28.445922052007518
+}

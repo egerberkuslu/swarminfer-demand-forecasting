@@ -1,0 +1,18 @@
+{
+ "arm_jobs_missing": [],
+ "arms_set_to_expert_3.9c": 0,
+ "code_sha256": {
+  "c1_stats.py": "3114ef8934c3f6fd782acec89cd9b7d61d3d0d899207ceaa6982d06d90dedb94",
+  "learned_gate.py": "10d9b66c223c66dc8da864155a7364bab3f1abff13755306c1429f51b7a534e6",
+  "rev1_lib.py": "9646e77bd4806961c798f13cdf15cde991f4dba3884f9e0b917523f3afe914d9",
+  "stage_c1.py": "099c2f39ed4e45b2f3310182cfec3c84ebaeccd69a4b21f82e64be9a8ea2b498",
+  "stage_common.py": "f7553a9ee6737b52cf49608ebb6109d3654bba73192b6d117e4dcdf8ae23dca5"
+ },
+ "complete": true,
+ "dec_valb_refit_max_abs_diff": 0.0,
+ "fallbacks_3.9c": [],
+ "minutes": 26.063533997535707,
+ "n_series": 92,
+ "rc": 0,
+ "registration": "REPAIR_PREREG_REV1.md 3.6, 3.7, 3.8, 3.9, 5.3; DEVIATIONS C31"
+}

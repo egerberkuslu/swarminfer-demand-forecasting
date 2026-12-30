@@ -1,0 +1,61 @@
+{
+  "dataset": "abilene",
+  "model": "lstm",
+  "horizon": 6,
+  "chosen": {
+    "input_chunk_length": 168,
+    "n_epochs": 10,
+    "batch_size": 64,
+    "lr": 0.001,
+    "patience": 4,
+    "hidden_dim": 64,
+    "n_rnn_layers": 1,
+    "dropout": 0.1
+  },
+  "val_rmse": 0.4871210206985954,
+  "search_space": [
+    {
+      "hidden_dim": 32
+    },
+    {
+      "hidden_dim": 64
+    }
+  ],
+  "all_results": [
+    {
+      "candidate": {
+        "input_chunk_length": 168,
+        "n_epochs": 10,
+        "batch_size": 64,
+        "lr": 0.001,
+        "patience": 4,
+        "hidden_dim": 32,
+        "n_rnn_layers": 1,
+        "dropout": 0.1
+      },
+      "val_rmse": 0.5442186020807833,
+      "fit_s": 2.6433169149968307,
+      "predict_s": 0.7812377079972066,
+      "n_params": 4513,
+      "status": "ok"
+    },
+    {
+      "candidate": {
+        "input_chunk_length": 168,
+        "n_epochs": 10,
+        "batch_size": 64,
+        "lr": 0.001,
+        "patience": 4,
+        "hidden_dim": 64,
+        "n_rnn_layers": 1,
+        "dropout": 0.1
+      },
+      "val_rmse": 0.4871210206985954,
+      "fit_s": 2.920581669008243,
+      "predict_s": 0.567017263994785,
+      "n_params": 17217,
+      "status": "ok"
+    }
+  ],
+  "elapsed_seconds": 6.912947824996081
+}

@@ -1,0 +1,61 @@
+{
+  "dataset": "nab_twitter",
+  "model": "tcn",
+  "horizon": 24,
+  "chosen": {
+    "input_chunk_length": 168,
+    "n_epochs": 10,
+    "batch_size": 64,
+    "lr": 0.001,
+    "patience": 4,
+    "num_filters": 16,
+    "kernel_size": 3,
+    "dropout": 0.1
+  },
+  "val_rmse": 0.6164640323971372,
+  "search_space": [
+    {
+      "num_filters": 16
+    },
+    {
+      "num_filters": 32
+    }
+  ],
+  "all_results": [
+    {
+      "candidate": {
+        "input_chunk_length": 168,
+        "n_epochs": 10,
+        "batch_size": 64,
+        "lr": 0.001,
+        "patience": 4,
+        "num_filters": 16,
+        "kernel_size": 3,
+        "dropout": 0.1
+      },
+      "val_rmse": 0.6164640323971372,
+      "fit_s": 0.9549822499975562,
+      "predict_s": 0.16578847299388144,
+      "n_params": 8002,
+      "status": "ok"
+    },
+    {
+      "candidate": {
+        "input_chunk_length": 168,
+        "n_epochs": 10,
+        "batch_size": 64,
+        "lr": 0.001,
+        "patience": 4,
+        "num_filters": 32,
+        "kernel_size": 3,
+        "dropout": 0.1
+      },
+      "val_rmse": 0.6205157488928442,
+      "fit_s": 2.004379894991871,
+      "predict_s": 0.12165500999253709,
+      "n_params": 31362,
+      "status": "ok"
+    }
+  ],
+  "elapsed_seconds": 3.2472535429988056
+}

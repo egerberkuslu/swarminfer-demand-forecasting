@@ -1,0 +1,61 @@
+{
+  "dataset": "geant",
+  "model": "gru",
+  "horizon": 1,
+  "chosen": {
+    "input_chunk_length": 168,
+    "n_epochs": 10,
+    "batch_size": 64,
+    "lr": 0.001,
+    "patience": 4,
+    "hidden_dim": 32,
+    "n_rnn_layers": 1,
+    "dropout": 0.1
+  },
+  "val_rmse": 0.06921998024070376,
+  "search_space": [
+    {
+      "hidden_dim": 32
+    },
+    {
+      "hidden_dim": 64
+    }
+  ],
+  "all_results": [
+    {
+      "candidate": {
+        "input_chunk_length": 168,
+        "n_epochs": 10,
+        "batch_size": 64,
+        "lr": 0.001,
+        "patience": 4,
+        "hidden_dim": 32,
+        "n_rnn_layers": 1,
+        "dropout": 0.1
+      },
+      "val_rmse": 0.06921998024070376,
+      "fit_s": 0.9437981380033307,
+      "predict_s": 0.14925738699093927,
+      "n_params": 3393,
+      "status": "ok"
+    },
+    {
+      "candidate": {
+        "input_chunk_length": 168,
+        "n_epochs": 10,
+        "batch_size": 64,
+        "lr": 0.001,
+        "patience": 4,
+        "hidden_dim": 64,
+        "n_rnn_layers": 1,
+        "dropout": 0.1
+      },
+      "val_rmse": 0.09889598888734104,
+      "fit_s": 1.1317508369975258,
+      "predict_s": 0.16083298799640033,
+      "n_params": 12929,
+      "status": "ok"
+    }
+  ],
+  "elapsed_seconds": 2.386057924988563
+}

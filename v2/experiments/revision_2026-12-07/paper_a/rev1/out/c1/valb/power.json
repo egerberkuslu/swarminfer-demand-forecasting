@@ -1,0 +1,130 @@
+{
+ "P1": {
+  "delta": 1.0,
+  "df": 6.124457308248915,
+  "flag_sd_above_1.5_or_icc_above_0.4": true,
+  "icc": 0.118089127588951,
+  "icc_used": 0.118089127588951,
+  "level": 0.975,
+  "mean_gain_valb": -0.5429745887259141,
+  "n_institutions": 10,
+  "n_series": 92,
+  "n_sim": 10000,
+  "sd_between_series": 3.805845776508147,
+  "seed": 20261207,
+  "sim": {
+   "mu_0": {
+    "mean_half_width": 1.7679947834103602,
+    "outcomes": {
+     "EQUIVALENT": 0.0188,
+     "RELEVANT BENEFIT": 0.0176,
+     "SMALL BENEFIT": 0.0003,
+     "UNDETERMINED": 0.9472,
+     "WORSE": 0.0161
+    },
+    "p_benefit": 0.017900000000000003
+   },
+   "mu_0.5": {
+    "mean_half_width": 1.768489069769703,
+    "outcomes": {
+     "EQUIVALENT": 0.0112,
+     "RELEVANT BENEFIT": 0.0666,
+     "SMALL BENEFIT": 0.0002,
+     "UNDETERMINED": 0.919,
+     "WORSE": 0.003
+    },
+    "p_benefit": 0.06680000000000001
+   },
+   "mu_1": {
+    "mean_half_width": 1.762160065818678,
+    "outcomes": {
+     "EQUIVALENT": 0.0038,
+     "RELEVANT BENEFIT": 0.1985,
+     "SMALL BENEFIT": 0.0,
+     "UNDETERMINED": 0.7977,
+     "WORSE": 0.0
+    },
+    "p_benefit": 0.1985
+   },
+   "mu_2": {
+    "mean_half_width": 1.7735371942111735,
+    "outcomes": {
+     "EQUIVALENT": 0.0002,
+     "RELEVANT BENEFIT": 0.6149,
+     "SMALL BENEFIT": 0.0,
+     "UNDETERMINED": 0.3849,
+     "WORSE": 0.0
+    },
+    "p_benefit": 0.6149
+   }
+  }
+ },
+ "P2": {
+  "delta": 1.0,
+  "df": 6.124457308248915,
+  "flag_sd_above_1.5_or_icc_above_0.4": true,
+  "icc": 0.0765670055723234,
+  "icc_used": 0.0765670055723234,
+  "level": 0.975,
+  "mean_gain_valb": -0.541895499814608,
+  "n_institutions": 10,
+  "n_series": 92,
+  "n_sim": 10000,
+  "sd_between_series": 3.0202848868829903,
+  "seed": 20261207,
+  "sim": {
+   "mu_0": {
+    "mean_half_width": 1.2477423170685245,
+    "outcomes": {
+     "EQUIVALENT": 0.1073,
+     "RELEVANT BENEFIT": 0.0174,
+     "SMALL BENEFIT": 0.0007,
+     "UNDETERMINED": 0.86,
+     "WORSE": 0.0146
+    },
+    "p_benefit": 0.018099999999999998
+   },
+   "mu_0.5": {
+    "mean_half_width": 1.2468897881294358,
+    "outcomes": {
+     "EQUIVALENT": 0.0592,
+     "RELEVANT BENEFIT": 0.1067,
+     "SMALL BENEFIT": 0.002,
+     "UNDETERMINED": 0.831,
+     "WORSE": 0.0011
+    },
+    "p_benefit": 0.1087
+   },
+   "mu_1": {
+    "mean_half_width": 1.243577961971867,
+    "outcomes": {
+     "EQUIVALENT": 0.0112,
+     "RELEVANT BENEFIT": 0.3574,
+     "SMALL BENEFIT": 0.0006,
+     "UNDETERMINED": 0.6308,
+     "WORSE": 0.0
+    },
+    "p_benefit": 0.358
+   },
+   "mu_2": {
+    "mean_half_width": 1.250261998779176,
+    "outcomes": {
+     "EQUIVALENT": 0.0001,
+     "RELEVANT BENEFIT": 0.8842,
+     "SMALL BENEFIT": 0.0,
+     "UNDETERMINED": 0.1157,
+     "WORSE": 0.0
+    },
+    "p_benefit": 0.8842
+   }
+  }
+ },
+ "action_if_flag": "raise the caps to 20 and 6 before test is read and log it as a deviation (5.8)",
+ "flag_sd_above_1.5_or_icc_above_0.4": true,
+ "registration": "REPAIR_PREREG_REV1.md 5.8",
+ "true_gains": [
+  0.5,
+  1.0,
+  2.0
+ ]
+}

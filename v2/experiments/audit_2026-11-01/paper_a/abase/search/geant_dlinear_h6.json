@@ -1,0 +1,55 @@
+{
+  "dataset": "geant",
+  "model": "dlinear",
+  "horizon": 6,
+  "chosen": {
+    "input_chunk_length": 168,
+    "n_epochs": 10,
+    "batch_size": 64,
+    "lr": 0.001,
+    "patience": 4,
+    "kernel_size": 25
+  },
+  "val_rmse": 0.26633926973833205,
+  "search_space": [
+    {
+      "kernel_size": 13
+    },
+    {
+      "kernel_size": 25
+    }
+  ],
+  "all_results": [
+    {
+      "candidate": {
+        "input_chunk_length": 168,
+        "n_epochs": 10,
+        "batch_size": 64,
+        "lr": 0.001,
+        "patience": 4,
+        "kernel_size": 13
+      },
+      "val_rmse": 0.2687799552162166,
+      "fit_s": 0.5086161499930313,
+      "predict_s": 0.17681427201023325,
+      "n_params": 2028,
+      "status": "ok"
+    },
+    {
+      "candidate": {
+        "input_chunk_length": 168,
+        "n_epochs": 10,
+        "batch_size": 64,
+        "lr": 0.001,
+        "patience": 4,
+        "kernel_size": 25
+      },
+      "val_rmse": 0.26633926973833205,
+      "fit_s": 0.5112339119950775,
+      "predict_s": 0.17597642198961694,
+      "n_params": 2028,
+      "status": "ok"
+    }
+  ],
+  "elapsed_seconds": 1.3730707630020333
+}

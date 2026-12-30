@@ -1,0 +1,389 @@
+{
+ "chronos_bolt": {
+  "cell_mean_rmse": {
+   "abilene|h1": {
+    "chronos_bolt_base": 0.17371161774712357,
+    "chronos_bolt_mini": 0.17565805132346615,
+    "chronos_bolt_small": 0.17018416327409353,
+    "chronos_bolt_tiny": 0.17724286759186028
+   },
+   "abilene|h12": {
+    "chronos_bolt_base": 0.22278876395885033,
+    "chronos_bolt_mini": 0.23350933582119834,
+    "chronos_bolt_small": 0.22583499815563216,
+    "chronos_bolt_tiny": 0.23418177197003093
+   },
+   "abilene|h24": {
+    "chronos_bolt_base": 0.23788182893105744,
+    "chronos_bolt_mini": 0.2462026431631515,
+    "chronos_bolt_small": 0.2386426901538274,
+    "chronos_bolt_tiny": 0.2502835203052059
+   },
+   "abilene|h3": {
+    "chronos_bolt_base": 0.2054958680258914,
+    "chronos_bolt_mini": 0.2111624313649024,
+    "chronos_bolt_small": 0.203707717990575,
+    "chronos_bolt_tiny": 0.20891047067400223
+   },
+   "abilene|h6": {
+    "chronos_bolt_base": 0.2146519999058631,
+    "chronos_bolt_mini": 0.22292448480696836,
+    "chronos_bolt_small": 0.2154786214795124,
+    "chronos_bolt_tiny": 0.221794446943821
+   },
+   "cesnet|h1": {
+    "chronos_bolt_base": 0.2620439021800326,
+    "chronos_bolt_mini": 0.26525962581769474,
+    "chronos_bolt_small": 0.26475515005467426,
+    "chronos_bolt_tiny": 0.282909230840835
+   },
+   "cesnet|h12": {
+    "chronos_bolt_base": 0.4538060490737162,
+    "chronos_bolt_mini": 0.44050223333312893,
+    "chronos_bolt_small": 0.4454621093464483,
+    "chronos_bolt_tiny": 0.45555382594595867
+   },
+   "cesnet|h24": {
+    "chronos_bolt_base": 0.5002097294166453,
+    "chronos_bolt_mini": 0.4820970857048047,
+    "chronos_bolt_small": 0.4897484885121998,
+    "chronos_bolt_tiny": 0.491799418004618
+   },
+   "cesnet|h3": {
+    "chronos_bolt_base": 0.3305407948709371,
+    "chronos_bolt_mini": 0.3302738867581451,
+    "chronos_bolt_small": 0.3314691839918904,
+    "chronos_bolt_tiny": 0.35151562219205496
+   },
+   "cesnet|h6": {
+    "chronos_bolt_base": 0.3957951423465562,
+    "chronos_bolt_mini": 0.3869392575758503,
+    "chronos_bolt_small": 0.3897785673354342,
+    "chronos_bolt_tiny": 0.40682519536035083
+   },
+   "geant|h1": {
+    "chronos_bolt_base": 0.07425679863474428,
+    "chronos_bolt_mini": 0.07394742501201974,
+    "chronos_bolt_small": 0.07687248603985308,
+    "chronos_bolt_tiny": 0.07713037653226475
+   },
+   "geant|h12": {
+    "chronos_bolt_base": 0.12571410937069405,
+    "chronos_bolt_mini": 0.12649285688366108,
+    "chronos_bolt_small": 0.13039974892924602,
+    "chronos_bolt_tiny": 0.12942126170952098
+   },
+   "geant|h24": {
+    "chronos_bolt_base": 0.1434155447363864,
+    "chronos_bolt_mini": 0.15163702191517647,
+    "chronos_bolt_small": 0.14851585161525058,
+    "chronos_bolt_tiny": 0.15372944119361623
+   },
+   "geant|h3": {
+    "chronos_bolt_base": 0.09293532543897393,
+    "chronos_bolt_mini": 0.09245853870821467,
+    "chronos_bolt_small": 0.09733562358656125,
+    "chronos_bolt_tiny": 0.09523590814854617
+   },
+   "geant|h6": {
+    "chronos_bolt_base": 0.10656936058536602,
+    "chronos_bolt_mini": 0.10702623248808049,
+    "chronos_bolt_small": 0.11214217943902145,
+    "chronos_bolt_tiny": 0.109484413565021
+   },
+   "nab_aws_cpu|h1": {
+    "chronos_bolt_base": 0.8332305267793506,
+    "chronos_bolt_mini": 0.8851892617930142,
+    "chronos_bolt_small": 0.8661994100643045,
+    "chronos_bolt_tiny": 0.869888144512018
+   },
+   "nab_aws_cpu|h12": {
+    "chronos_bolt_base": 0.8040397426752114,
+    "chronos_bolt_mini": 0.8294450048016032,
+    "chronos_bolt_small": 0.8195154063547723,
+    "chronos_bolt_tiny": 0.8184851805254744
+   },
+   "nab_aws_cpu|h24": {
+    "chronos_bolt_base": 0.8663181938366191,
+    "chronos_bolt_mini": 0.8890758213849478,
+    "chronos_bolt_small": 0.8754171909992915,
+    "chronos_bolt_tiny": 0.8681969287367581
+   },
+   "nab_aws_cpu|h3": {
+    "chronos_bolt_base": 0.83644368760898,
+    "chronos_bolt_mini": 0.8696395083314379,
+    "chronos_bolt_small": 0.8614717610320304,
+    "chronos_bolt_tiny": 0.8591526783818456
+   },
+   "nab_aws_cpu|h6": {
+    "chronos_bolt_base": 0.8309521841953704,
+    "chronos_bolt_mini": 0.8567576881663156,
+    "chronos_bolt_small": 0.8494152069645192,
+    "chronos_bolt_tiny": 0.8507676728433718
+   },
+   "nab_twitter|h1": {
+    "chronos_bolt_base": 0.42706226527500984,
+    "chronos_bolt_mini": 0.4285226412847661,
+    "chronos_bolt_small": 0.41766432583837587,
+    "chronos_bolt_tiny": 0.4321757307967148
+   },
+   "nab_twitter|h12": {
+    "chronos_bolt_base": 0.43745762909147545,
+    "chronos_bolt_mini": 0.4416082304840392,
+    "chronos_bolt_small": 0.43576895083625433,
+    "chronos_bolt_tiny": 0.44034997548983534
+   },
+   "nab_twitter|h24": {
+    "chronos_bolt_base": 0.434680370037881,
+    "chronos_bolt_mini": 0.4387481261072077,
+    "chronos_bolt_small": 0.4316278752593937,
+    "chronos_bolt_tiny": 0.433786103562132
+   },
+   "nab_twitter|h3": {
+    "chronos_bolt_base": 0.42451327422967555,
+    "chronos_bolt_mini": 0.42948643707269285,
+    "chronos_bolt_small": 0.4152035343039516,
+    "chronos_bolt_tiny": 0.4305524145082872
+   },
+   "nab_twitter|h6": {
+    "chronos_bolt_base": 0.42835198446239175,
+    "chronos_bolt_mini": 0.4310696322269133,
+    "chronos_bolt_small": 0.42007960627656266,
+    "chronos_bolt_tiny": 0.4312429486018506
+   }
+  },
+  "cell_rank": {
+   "abilene|h1": {
+    "chronos_bolt_base": 2.0,
+    "chronos_bolt_mini": 3.0,
+    "chronos_bolt_small": 1.0,
+    "chronos_bolt_tiny": 4.0
+   },
+   "abilene|h12": {
+    "chronos_bolt_base": 1.0,
+    "chronos_bolt_mini": 3.0,
+    "chronos_bolt_small": 2.0,
+    "chronos_bolt_tiny": 4.0
+   },
+   "abilene|h24": {
+    "chronos_bolt_base": 1.0,
+    "chronos_bolt_mini": 3.0,
+    "chronos_bolt_small": 2.0,
+    "chronos_bolt_tiny": 4.0
+   },
+   "abilene|h3": {
+    "chronos_bolt_base": 2.0,
+    "chronos_bolt_mini": 4.0,
+    "chronos_bolt_small": 1.0,
+    "chronos_bolt_tiny": 3.0
+   },
+   "abilene|h6": {
+    "chronos_bolt_base": 1.0,
+    "chronos_bolt_mini": 4.0,
+    "chronos_bolt_small": 2.0,
+    "chronos_bolt_tiny": 3.0
+   },
+   "cesnet|h1": {
+    "chronos_bolt_base": 1.0,
+    "chronos_bolt_mini": 3.0,
+    "chronos_bolt_small": 2.0,
+    "chronos_bolt_tiny": 4.0
+   },
+   "cesnet|h12": {
+    "chronos_bolt_base": 3.0,
+    "chronos_bolt_mini": 1.0,
+    "chronos_bolt_small": 2.0,
+    "chronos_bolt_tiny": 4.0
+   },
+   "cesnet|h24": {
+    "chronos_bolt_base": 4.0,
+    "chronos_bolt_mini": 1.0,
+    "chronos_bolt_small": 2.0,
+    "chronos_bolt_tiny": 3.0
+   },
+   "cesnet|h3": {
+    "chronos_bolt_base": 2.0,
+    "chronos_bolt_mini": 1.0,
+    "chronos_bolt_small": 3.0,
+    "chronos_bolt_tiny": 4.0
+   },
+   "cesnet|h6": {
+    "chronos_bolt_base": 3.0,
+    "chronos_bolt_mini": 1.0,
+    "chronos_bolt_small": 2.0,
+    "chronos_bolt_tiny": 4.0
+   },
+   "geant|h1": {
+    "chronos_bolt_base": 2.0,
+    "chronos_bolt_mini": 1.0,
+    "chronos_bolt_small": 3.0,
+    "chronos_bolt_tiny": 4.0
+   },
+   "geant|h12": {
+    "chronos_bolt_base": 1.0,
+    "chronos_bolt_mini": 2.0,
+    "chronos_bolt_small": 4.0,
+    "chronos_bolt_tiny": 3.0
+   },
+   "geant|h24": {
+    "chronos_bolt_base": 1.0,
+    "chronos_bolt_mini": 3.0,
+    "chronos_bolt_small": 2.0,
+    "chronos_bolt_tiny": 4.0
+   },
+   "geant|h3": {
+    "chronos_bolt_base": 2.0,
+    "chronos_bolt_mini": 1.0,
+    "chronos_bolt_small": 4.0,
+    "chronos_bolt_tiny": 3.0
+   },
+   "geant|h6": {
+    "chronos_bolt_base": 1.0,
+    "chronos_bolt_mini": 2.0,
+    "chronos_bolt_small": 4.0,
+    "chronos_bolt_tiny": 3.0
+   },
+   "nab_aws_cpu|h1": {
+    "chronos_bolt_base": 1.0,
+    "chronos_bolt_mini": 4.0,
+    "chronos_bolt_small": 2.0,
+    "chronos_bolt_tiny": 3.0
+   },
+   "nab_aws_cpu|h12": {
+    "chronos_bolt_base": 1.0,
+    "chronos_bolt_mini": 4.0,
+    "chronos_bolt_small": 3.0,
+    "chronos_bolt_tiny": 2.0
+   },
+   "nab_aws_cpu|h24": {
+    "chronos_bolt_base": 1.0,
+    "chronos_bolt_mini": 4.0,
+    "chronos_bolt_small": 3.0,
+    "chronos_bolt_tiny": 2.0
+   },
+   "nab_aws_cpu|h3": {
+    "chronos_bolt_base": 1.0,
+    "chronos_bolt_mini": 4.0,
+    "chronos_bolt_small": 3.0,
+    "chronos_bolt_tiny": 2.0
+   },
+   "nab_aws_cpu|h6": {
+    "chronos_bolt_base": 1.0,
+    "chronos_bolt_mini": 4.0,
+    "chronos_bolt_small": 2.0,
+    "chronos_bolt_tiny": 3.0
+   },
+   "nab_twitter|h1": {
+    "chronos_bolt_base": 2.0,
+    "chronos_bolt_mini": 3.0,
+    "chronos_bolt_small": 1.0,
+    "chronos_bolt_tiny": 4.0
+   },
+   "nab_twitter|h12": {
+    "chronos_bolt_base": 2.0,
+    "chronos_bolt_mini": 4.0,
+    "chronos_bolt_small": 1.0,
+    "chronos_bolt_tiny": 3.0
+   },
+   "nab_twitter|h24": {
+    "chronos_bolt_base": 3.0,
+    "chronos_bolt_mini": 4.0,
+    "chronos_bolt_small": 1.0,
+    "chronos_bolt_tiny": 2.0
+   },
+   "nab_twitter|h3": {
+    "chronos_bolt_base": 2.0,
+    "chronos_bolt_mini": 3.0,
+    "chronos_bolt_small": 1.0,
+    "chronos_bolt_tiny": 4.0
+   },
+   "nab_twitter|h6": {
+    "chronos_bolt_base": 2.0,
+    "chronos_bolt_mini": 3.0,
+    "chronos_bolt_small": 1.0,
+    "chronos_bolt_tiny": 4.0
+   }
+  },
+  "chosen": "chronos_bolt_base",
+  "mean_rank": {
+   "chronos_bolt_base": 1.72,
+   "chronos_bolt_mini": 2.8,
+   "chronos_bolt_small": 2.16,
+   "chronos_bolt_tiny": 3.32
+  },
+  "n_cells": 25,
+  "rule": "3.6: mean rank over the cells of the val-A scaled RMSE, ties to the smaller size"
+ },
+ "moirai_zs": {
+  "choices": {
+   "abilene": {
+    "chosen": 64,
+    "rows": [
+     {
+      "patch_size": 32,
+      "vala_rmse": 0.2751925183267932
+     },
+     {
+      "patch_size": 64,
+      "vala_rmse": 0.26451231340418274
+     }
+    ]
+   },
+   "cesnet": {
+    "chosen": 32,
+    "rows": [
+     {
+      "patch_size": 32,
+      "vala_rmse": 0.4127030593507987
+     },
+     {
+      "patch_size": 64,
+      "vala_rmse": 0.4171387659974845
+     }
+    ]
+   },
+   "geant": {
+    "chosen": 64,
+    "rows": [
+     {
+      "patch_size": 32,
+      "vala_rmse": 0.12065948918435655
+     },
+     {
+      "patch_size": 64,
+      "vala_rmse": 0.1128569542079953
+     }
+    ]
+   },
+   "nab_aws_cpu": {
+    "chosen": 64,
+    "rows": [
+     {
+      "patch_size": 32,
+      "vala_rmse": 0.880109885826499
+     },
+     {
+      "patch_size": 64,
+      "vala_rmse": 0.8754051225074239
+     }
+    ]
+   },
+   "nab_twitter": {
+    "chosen": 64,
+    "rows": [
+     {
+      "patch_size": 32,
+      "vala_rmse": 0.4874707884533458
+     },
+     {
+      "patch_size": 64,
+      "vala_rmse": 0.4334151176642145
+     }
+    ]
+   }
+  },
+  "rule": "3.4: per trace, val-A RMSE at h = 6, seed 42, ties to 32"
+ },
+ "read": "train and val-A only (series cut after val-A)",
+ "registration": "REPAIR_PREREG_REV1.md 3.4, 3.6; DEVIATIONS_REV1.md C13, C14, C16, C26, C27, D5, D6"
+}

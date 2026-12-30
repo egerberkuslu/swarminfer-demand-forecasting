@@ -1,0 +1,55 @@
+{
+  "dataset": "nab_aws_cpu",
+  "model": "dlinear",
+  "horizon": 6,
+  "chosen": {
+    "input_chunk_length": 168,
+    "n_epochs": 10,
+    "batch_size": 64,
+    "lr": 0.001,
+    "patience": 4,
+    "kernel_size": 25
+  },
+  "val_rmse": 0.7254962445500865,
+  "search_space": [
+    {
+      "kernel_size": 13
+    },
+    {
+      "kernel_size": 25
+    }
+  ],
+  "all_results": [
+    {
+      "candidate": {
+        "input_chunk_length": 168,
+        "n_epochs": 10,
+        "batch_size": 64,
+        "lr": 0.001,
+        "patience": 4,
+        "kernel_size": 13
+      },
+      "val_rmse": 0.7272840142764472,
+      "fit_s": 0.4012031189922709,
+      "predict_s": 0.15215345899923705,
+      "n_params": 2028,
+      "status": "ok"
+    },
+    {
+      "candidate": {
+        "input_chunk_length": 168,
+        "n_epochs": 10,
+        "batch_size": 64,
+        "lr": 0.001,
+        "patience": 4,
+        "kernel_size": 25
+      },
+      "val_rmse": 0.7254962445500865,
+      "fit_s": 0.4088432829885278,
+      "predict_s": 0.14983590100018773,
+      "n_params": 2028,
+      "status": "ok"
+    }
+  ],
+  "elapsed_seconds": 1.112540877002175
+}

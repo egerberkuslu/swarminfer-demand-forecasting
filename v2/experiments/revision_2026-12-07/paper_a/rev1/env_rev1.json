@@ -1,0 +1,679 @@
+{
+ "registration": "submission/paper_a/contract/REPAIR_PREREG_REV1.md 3.1, 3.3",
+ "python": "/home/ege/Desktop/zaman-serisi-yayin/.tsfm-venv/bin/python",
+ "device": "NVIDIA GeForce RTX 3060",
+ "models": {
+  "chronos_bolt_tiny": {
+   "repo": "amazon/chronos-bolt-tiny",
+   "revision": "a0e552de83495b5c28c14c71c374f3e33280b340",
+   "weights_sha256": {
+    "model.safetensors": "75068728d376d2bec670379eeef4bfb4d24c0cfe24d957451f8d19b447030a32"
+   },
+   "context": {
+    "max_context": 2048,
+    "source": "config.json chronos_config.context_length"
+   },
+   "dtype": [
+    "bfloat16"
+   ],
+   "device": "cuda",
+   "batch": 64,
+   "fm2_match": null
+  },
+  "chronos_bolt_mini": {
+   "repo": "amazon/chronos-bolt-mini",
+   "revision": "251268337516a88e253628c43e1d26ec577b376b",
+   "weights_sha256": {
+    "model.safetensors": "1a1a4297f132b808c5c7da24e3cce549d519c01ff5c2661fcad404baba018f24"
+   },
+   "context": {
+    "max_context": 2048,
+    "source": "config.json chronos_config.context_length"
+   },
+   "dtype": [
+    "bfloat16"
+   ],
+   "device": "cuda",
+   "batch": 64,
+   "fm2_match": null
+  },
+  "chronos_bolt_small": {
+   "repo": "amazon/chronos-bolt-small",
+   "revision": "772f3d25d38aec6d914c8949dab4462e2d46f5d8",
+   "weights_sha256": {
+    "model.safetensors": "06a6a19bbe74bc10a9cd193bd4bf2bf638ae07f7e0d51653ae7ab8ea968a21dd"
+   },
+   "context": {
+    "max_context": 2048,
+    "source": "config.json chronos_config.context_length"
+   },
+   "dtype": [
+    "bfloat16"
+   ],
+   "device": "cuda",
+   "batch": 64,
+   "fm2_match": true
+  },
+  "chronos_bolt_base": {
+   "repo": "amazon/chronos-bolt-base",
+   "revision": "5d9f166d69f47aef3401367a7b842e78fe97b121",
+   "weights_sha256": {
+    "model.safetensors": "31f875483a3215bc6880a0837ea608a13ce55f88ad90538c3cdd0b29aeb60b36"
+   },
+   "context": {
+    "max_context": 2048,
+    "source": "config.json chronos_config.context_length"
+   },
+   "dtype": [
+    "bfloat16"
+   ],
+   "device": "cuda",
+   "batch": 32,
+   "fm2_match": null
+  },
+  "chronos_zs": {
+   "repo": "amazon/chronos-t5-small",
+   "revision": "a971ba21945c4f1796b17a91fe69214b5f4ad472",
+   "weights_sha256": {
+    "model.safetensors": "9c8b6fde5300f72b01c173153bf9288fa0a200614275bf0585071ad71a6a3d43"
+   },
+   "context": {
+    "max_context": 512,
+    "source": "config.json chronos_config.context_length"
+   },
+   "dtype": [
+    "bfloat16"
+   ],
+   "device": "cuda",
+   "batch": 16,
+   "fm2_match": null
+  },
+  "chronos_ft": {
+   "repo": "amazon/chronos-t5-tiny",
+   "revision": "29d808298f1a62493e7b9a5e08529d0d930fa189",
+   "weights_sha256": {
+    "model.safetensors": "eed458758bd8165d80f496a90bcd2cfed9f1bf7d7b08677acd64e0f7d72bdcf2"
+   },
+   "context": {
+    "max_context": 512,
+    "source": "config.json chronos_config.context_length"
+   },
+   "dtype": [
+    "bfloat16"
+   ],
+   "device": "cuda",
+   "batch": 16,
+   "fm2_match": null
+  },
+  "chronos2_zs": {
+   "repo": "autogluon/chronos-2",
+   "revision": "60088152a34e242427b44c3100014473a0157d53",
+   "weights_sha256": {
+    "model.safetensors": "ddcda3c7508bf2528087723e98a20707cc04b7f370ae275a9fd88078ddba4f42"
+   },
+   "context": {
+    "max_context": 8192,
+    "source": "config.json chronos_config.context_length"
+   },
+   "dtype": [
+    "bfloat16"
+   ],
+   "device": "cuda",
+   "batch": 32,
+   "fm2_match": true
+  },
+  "chronos2_small_zs": {
+   "repo": "autogluon/chronos-2-small",
+   "revision": "ddec01313e50b6bc58ebaa92ede81bc24a3d9f9a",
+   "weights_sha256": {
+    "model.safetensors": "492290ae82bb89f9769e3479ce90b3179de1f33e600c34daa0352531538b23cd"
+   },
+   "context": {
+    "max_context": 8192,
+    "source": "config.json chronos_config.context_length"
+   },
+   "dtype": [
+    "bfloat16"
+   ],
+   "device": "cuda",
+   "batch": 32,
+   "fm2_match": null
+  },
+  "tirex_zs": {
+   "repo": "NX-AI/TiRex",
+   "revision": "63c740922493f5fbe60b277609ec62babfba2762",
+   "weights_sha256": {
+    "model.ckpt": "b8c3f5a036c63272ce4b91c00187e26922a394cb6cb49d4e16db070ad0422314"
+   },
+   "context": {
+    "max_context": 2048,
+    "source": "model.ckpt hyper_parameters.train_ctx_len"
+   },
+   "dtype": [
+    "float32"
+   ],
+   "device": "cuda",
+   "batch": 64,
+   "fm2_match": true
+  },
+  "flowstate_zs": {
+   "repo": "ibm-granite/granite-timeseries-flowstate-r1",
+   "revision": "b80e0f1b1c2d90edebe3d4f243ad046a3f935daa",
+   "weights_sha256": {
+    "model.safetensors": "a4a745458cfef1cce84ef060a2e7fe515e40a2e5b0ea54fb079570a75f324862"
+   },
+   "context": {
+    "max_context": 4096,
+    "source": "config.json context_length",
+    "decoder_patch_len": 6
+   },
+   "dtype": [
+    "float32"
+   ],
+   "device": "cuda",
+   "batch": 32,
+   "fm2_match": null
+  },
+  "timesfm_zs": {
+   "repo": "google/timesfm-2.5-200m-pytorch",
+   "revision": "1d952420fba87f3c6dee4f240de0f1a0fbc790e3",
+   "weights_sha256": {
+    "model.safetensors": "2f776efe6245e42b24bc4153ffdf61810140210e4bd3b01fb21f7aa779ab6ce8"
+   },
+   "context": {
+    "max_context": 16384,
+    "source": "config.json context_length",
+    "horizon_length": 128
+   },
+   "dtype": [
+    "float32"
+   ],
+   "device": "cuda",
+   "batch": 16,
+   "fm2_match": null
+  },
+  "timesfm3_zs": {
+   "repo": "google/timesfm-3.0-pytorch",
+   "revision": "297aa8f81ab7e152fa70c00de64e2da596d50572",
+   "weights_sha256": {
+    "model.safetensors": "a7592b0a8432baee54483254e5647856911ce69e09d09a9bb65904b2d98f17da"
+   },
+   "context": {
+    "max_context": 15360,
+    "source": "timesfm3.timesfm3_forecaster._MAX_CONTEXT_LENGTH (config.json has none)"
+   },
+   "dtype": [
+    "float32"
+   ],
+   "device": "cuda",
+   "batch": 16,
+   "fm2_match": null
+  },
+  "ttm_zs": {
+   "repo": "ibm-granite/granite-timeseries-ttm-r2",
+   "revision": "d6a79570cac0f33d526601cd3a0fc7c80a8f9a2f",
+   "weights_sha256": {
+    "model.safetensors": "a706726a7eb01bbcb42994b7dcb3c06ea9557898dbae8d480eb04fe8ccb89710"
+   },
+   "context": {
+    "max_context": 512,
+    "source": "config.json context_length"
+   },
+   "dtype": [
+    "float32"
+   ],
+   "device": "cuda",
+   "batch": 64,
+   "fm2_match": null
+  }
+ },
+ "not_built": {
+  "moirai_zs": "uni2ts needs torch < 2.5: runs in Z/.moirai-venv through fm_moirai.py; record in env_moirai.json"
+ },
+ "not_built_pins": {
+  "moirai_zs": {
+   "repo": "Salesforce/moirai-1.1-R-small",
+   "revision": "0c24ab99db2c1a70ea2a0fc03bf113329772ac64"
+  }
+ },
+ "libraries": {
+  "torch": "2.10.0+cu130",
+  "numpy": "1.26.4",
+  "chronos-forecasting": "2.2.2",
+  "tirex-ts": "1.4.2",
+  "timesfm": "3.0.0",
+  "granite-tsfm": "0.3.9",
+  "transformers": "4.57.6",
+  "huggingface_hub": "0.36.2",
+  "safetensors": "0.8.0"
+ },
+ "pip_freeze": [
+  "accelerate==1.14.0",
+  "action-msgs==2.0.4",
+  "action-tutorials-interfaces==0.33.11",
+  "action-tutorials-py==0.33.11",
+  "actionlib-msgs==5.3.8",
+  "actuator-msgs==0.0.1",
+  "adagio==0.2.6",
+  "aiohappyeyeballs==2.7.1",
+  "aiohttp==3.14.3",
+  "aiosignal==1.4.0",
+  "ament-cmake-test==2.5.6",
+  "ament-copyright==0.17.5",
+  "ament-cppcheck==0.17.5",
+  "ament-cpplint==0.17.5",
+  "ament-flake8==0.17.5",
+  "ament-index-python==1.8.4",
+  "ament-lint==0.17.5",
+  "ament-lint-cmake==0.17.5",
+  "ament-package==0.16.5",
+  "ament-pep257==0.17.5",
+  "ament-uncrustify==0.17.5",
+  "ament-xmllint==0.17.5",
+  "angles==1.16.1",
+  "annotated-doc==0.0.5",
+  "annotated-types==0.8.0",
+  "anyio==4.14.2",
+  "attrs==26.1.0",
+  "builtin-interfaces==2.0.4",
+  "certifi==2026.7.22",
+  "charset-normalizer==3.5.0",
+  "chronos-forecasting==2.2.2",
+  "click==8.4.2",
+  "cloudpickle==3.1.2",
+  "composition-interfaces==2.0.4",
+  "containernet==3.1",
+  "contourpy==1.3.3",
+  "coreforecast==0.0.18",
+  "cuda-bindings==13.0.3",
+  "cuda-pathfinder==1.6.0",
+  "cv-bridge==4.1.0",
+  "cycler==0.12.1",
+  "darts==0.44.1",
+  "datasets==5.0.1",
+  "demo-nodes-py==0.33.11",
+  "Deprecated==1.3.1",
+  "diagnostic-msgs==5.3.8",
+  "dill==0.4.1",
+  "docker==7.2.0",
+  "domain-coordinator==0.12.1",
+  "einops==0.8.2",
+  "example-interfaces==0.12.1",
+  "examples-rclpy-executors==0.19.7",
+  "examples-rclpy-minimal-action-client==0.19.7",
+  "examples-rclpy-minimal-action-server==0.19.7",
+  "examples-rclpy-minimal-client==0.19.7",
+  "examples-rclpy-minimal-publisher==0.19.7",
+  "examples-rclpy-minimal-service==0.19.7",
+  "examples-rclpy-minimal-subscriber==0.19.7",
+  "fastapi==0.141.1",
+  "filelock==3.29.0",
+  "fonttools==4.63.0",
+  "frozenlist==1.8.0",
+  "fsspec==2026.4.0",
+  "fugue==0.9.7",
+  "geometry-msgs==5.3.8",
+  "gps-msgs==2.1.2",
+  "granite-tsfm==0.3.9",
+  "h11==0.16.0",
+  "hf-xet==1.6.0",
+  "holidays==0.102",
+  "httpcore==1.0.9",
+  "httpx==0.28.1",
+  "huggingface_hub==0.36.2",
+  "idna==3.18",
+  "image-geometry==4.1.0",
+  "iniconfig==2.3.0",
+  "interactive-markers==2.5.5",
+  "Jinja2==3.1.6",
+  "joblib==1.5.3",
+  "kiwisolver==1.5.0",
+  "laser-geometry==2.7.2",
+  "launch==3.4.11",
+  "launch-ros==0.26.12",
+  "launch-testing==3.4.11",
+  "launch-testing-ros==0.26.12",
+  "launch-xml==3.4.11",
+  "launch-yaml==3.4.11",
+  "lifecycle-msgs==2.0.4",
+  "lightning-utilities==0.15.3",
+  "llvmlite==0.49.0",
+  "logging-demo==0.33.11",
+  "map-msgs==2.4.1",
+  "marine-acoustic-msgs==2.1.0",
+  "MarkupSafe==3.0.3",
+  "matplotlib==3.11.1",
+  "message-filters==4.11.17",
+  "mininet-wifi==2.6",
+  "more-itertools==11.1.0",
+  "mpmath==1.3.0",
+  "multidict==6.7.1",
+  "multiprocess==0.70.19",
+  "narwhals==2.24.0",
+  "nav-msgs==5.3.8",
+  "networkx==3.6.1",
+  "nfoursid==1.0.2",
+  "numba==0.67.0",
+  "numpy==1.26.4",
+  "nvidia-cublas==13.1.0.3",
+  "nvidia-cuda-cupti==13.0.85",
+  "nvidia-cuda-nvrtc==13.0.88",
+  "nvidia-cuda-runtime==13.0.96",
+  "nvidia-cudnn-cu13==9.15.1.9",
+  "nvidia-cufft==12.0.0.61",
+  "nvidia-cufile==1.15.1.6",
+  "nvidia-curand==10.4.0.35",
+  "nvidia-cusolver==12.0.4.66",
+  "nvidia-cusparse==12.6.3.3",
+  "nvidia-cusparselt-cu13==0.8.0",
+  "nvidia-nccl-cu13==2.28.9",
+  "nvidia-nvjitlink==13.0.88",
+  "nvidia-nvshmem-cu13==3.4.5",
+  "nvidia-nvtx==13.0.85",
+  "osrf-pycommon==2.1.7",
+  "packaging==26.3",
+  "pandas==2.3.3",
+  "patsy==1.0.2",
+  "pcl-msgs==1.0.0",
+  "pendulum-msgs==0.33.11",
+  "pillow==12.3.0",
+  "pluggy==1.6.0",
+  "propcache==0.5.2",
+  "psutil==7.2.2",
+  "pyarrow==25.0.1",
+  "pydantic==2.13.4",
+  "pydantic_core==2.46.4",
+  "Pygments==2.21.0",
+  "pyod==3.6.4",
+  "pyparsing==3.3.2",
+  "pytest==9.1.1",
+  "python-dateutil==2.9.0.post0",
+  "python-qt-binding==2.2.2",
+  "pytorch-lightning==2.6.5",
+  "pytz==2026.3.post1",
+  "PyYAML==6.0.3",
+  "qt-dotgraph==2.7.6",
+  "qt-gui==2.7.6",
+  "qt-gui-cpp==2.7.6",
+  "qt-gui-py-common==2.7.6",
+  "quality-of-service-demo-py==0.33.11",
+  "rcl-interfaces==2.0.4",
+  "rclpy==7.1.11",
+  "rcutils==6.7.6",
+  "regex==2026.7.19",
+  "requests==2.34.2",
+  "resource-retriever==3.4.4",
+  "rmw-dds-common==3.1.1",
+  "ros-gz-bridge==1.0.22",
+  "ros-gz-interfaces==1.0.22",
+  "ros-gz-sim==1.0.22",
+  "ros2action==0.32.10",
+  "ros2bag==0.26.11",
+  "ros2bag-mcap-cli==0.26.11",
+  "ros2bag-sqlite3-cli==0.26.11",
+  "ros2cli==0.32.10",
+  "ros2component==0.32.10",
+  "ros2doctor==0.32.10",
+  "ros2interface==0.32.10",
+  "ros2launch==0.26.12",
+  "ros2lifecycle==0.32.10",
+  "ros2multicast==0.32.10",
+  "ros2node==0.32.10",
+  "ros2param==0.32.10",
+  "ros2pkg==0.32.10",
+  "ros2plugin==5.4.5",
+  "ros2run==0.32.10",
+  "ros2service==0.32.10",
+  "ros2topic==0.32.10",
+  "rosbag2-interfaces==0.26.11",
+  "rosbag2-py==0.26.11",
+  "rosgraph-msgs==2.0.4",
+  "rosidl-adapter==4.6.9",
+  "rosidl-cli==4.6.9",
+  "rosidl-cmake==4.6.9",
+  "rosidl-generator-c==4.6.9",
+  "rosidl-generator-cpp==4.6.9",
+  "rosidl-generator-py==0.22.2",
+  "rosidl-generator-rs==0.4.12",
+  "rosidl-generator-type-description==4.6.9",
+  "rosidl-parser==4.6.9",
+  "rosidl-pycommon==4.6.9",
+  "rosidl-runtime-py==0.13.2",
+  "rosidl-typesupport-c==3.2.3",
+  "rosidl-typesupport-cpp==3.2.3",
+  "rosidl-typesupport-fastrtps-c==3.6.4",
+  "rosidl-typesupport-fastrtps-cpp==3.6.4",
+  "rosidl-typesupport-introspection-c==4.6.9",
+  "rosidl-typesupport-introspection-cpp==4.6.9",
+  "rpyutils==0.4.2",
+  "rqt-action==2.2.1",
+  "rqt-bag==1.5.6",
+  "rqt-bag-plugins==1.5.6",
+  "rqt-console==2.2.2",
+  "rqt-graph==1.5.6",
+  "rqt-gui==1.6.4",
+  "rqt-gui-py==1.6.4",
+  "rqt-msg==1.5.2",
+  "rqt-plot==1.4.5",
+  "rqt-publisher==1.7.3",
+  "rqt-py-common==1.6.4",
+  "rqt-py-console==1.2.3",
+  "rqt-reconfigure==1.6.4",
+  "rqt-service-caller==1.2.2",
+  "rqt-shell==1.2.3",
+  "rqt-srv==1.2.3",
+  "rqt-topic==1.7.5",
+  "safetensors==0.8.0",
+  "scikit-learn==1.7.2",
+  "scipy==1.17.1",
+  "sensor-msgs==5.3.8",
+  "sensor-msgs-py==5.3.8",
+  "service-msgs==2.0.4",
+  "setuptools==78.1.0",
+  "shap==0.49.1",
+  "shape-msgs==5.3.8",
+  "simulation-interfaces==1.5.1",
+  "six==1.17.0",
+  "slicer==0.0.8",
+  "sros2==0.13.6",
+  "starlette==1.6.0",
+  "statistics-msgs==2.0.4",
+  "statsforecast==2.1.1",
+  "statsmodels==0.14.6",
+  "std-msgs==5.3.8",
+  "std-srvs==5.3.8",
+  "stereo-msgs==5.3.8",
+  "sympy==1.14.0",
+  "teleop-twist-keyboard==2.4.1",
+  "tf2-geometry-msgs==0.36.21",
+  "tf2-kdl==0.36.21",
+  "tf2-msgs==0.36.21",
+  "tf2-py==0.36.21",
+  "tf2-ros-py==0.36.21",
+  "tf2-sensor-msgs==0.36.21",
+  "tf2-tools==0.36.21",
+  "theora-image-transport==4.0.7",
+  "threadpoolctl==3.6.0",
+  "timesfm==3.0.0",
+  "tirex-ts==1.4.2",
+  "tokenizers==0.22.2",
+  "topic-monitor==0.33.11",
+  "torch==2.10.0+cu130",
+  "torchmetrics==1.9.0",
+  "tqdm==4.70.0",
+  "trajectory-msgs==5.3.8",
+  "transformers==4.57.6",
+  "triad==1.0.2",
+  "triton==3.6.0",
+  "turtlesim==1.8.4",
+  "type-description-interfaces==2.0.4",
+  "typing-inspection==0.4.4",
+  "typing_extensions==4.15.0",
+  "tzdata==2026.3",
+  "unique-identifier-msgs==2.5.1",
+  "urllib3==2.7.0",
+  "utilsforecast==0.2.16",
+  "uvicorn==0.52.3",
+  "vision-msgs==4.1.1",
+  "visualization-msgs==5.3.8",
+  "wrapt==2.4.0",
+  "xacro==2.1.1",
+  "xarray==2026.7.0",
+  "xgboost==3.4.0",
+  "xxhash==4.0.1",
+  "yarl==1.24.5",
+  ""
+ ],
+ "timing": {
+  "chronos_bolt_tiny": {
+   "h": 24,
+   "windows": 1000,
+   "seconds": 4.65,
+   "seconds_per_1000": 4.65,
+   "peak_gpu_mb": 64,
+   "ctx_len_max": 2048,
+   "ctx_len_min": 601,
+   "q": true,
+   "p_mean": false
+  },
+  "chronos_bolt_mini": {
+   "h": 24,
+   "windows": 1000,
+   "seconds": 5.86,
+   "seconds_per_1000": 5.86,
+   "peak_gpu_mb": 122,
+   "ctx_len_max": 2048,
+   "ctx_len_min": 601,
+   "q": true,
+   "p_mean": false
+  },
+  "chronos_bolt_small": {
+   "h": 24,
+   "windows": 1000,
+   "seconds": 9.68,
+   "seconds_per_1000": 9.68,
+   "peak_gpu_mb": 174,
+   "ctx_len_max": 2048,
+   "ctx_len_min": 601,
+   "q": true,
+   "p_mean": false
+  },
+  "chronos_bolt_base": {
+   "h": 24,
+   "windows": 1000,
+   "seconds": 29.6,
+   "seconds_per_1000": 29.6,
+   "peak_gpu_mb": 573,
+   "ctx_len_max": 2048,
+   "ctx_len_min": 601,
+   "q": true,
+   "p_mean": false
+  },
+  "chronos_zs": {
+   "h": 24,
+   "windows": 1000,
+   "seconds": 25.54,
+   "seconds_per_1000": 25.54,
+   "peak_gpu_mb": 2510,
+   "ctx_len_max": 512,
+   "ctx_len_min": 512,
+   "q": true,
+   "p_mean": false
+  },
+  "chronos_ft": {
+   "h": 24,
+   "windows": 1000,
+   "seconds": 13.18,
+   "seconds_per_1000": 13.18,
+   "peak_gpu_mb": 1120,
+   "ctx_len_max": 512,
+   "ctx_len_min": 512,
+   "q": true,
+   "p_mean": false,
+   "fit_seconds": 14.1,
+   "best_epoch": 3,
+   "vala_loss": [
+    5.17941063174114,
+    5.177436440677966,
+    5.169732280431433
+   ]
+  },
+  "chronos2_zs": {
+   "h": 24,
+   "windows": 1000,
+   "seconds": 26.36,
+   "seconds_per_1000": 26.36,
+   "peak_gpu_mb": 297,
+   "ctx_len_max": 5686,
+   "ctx_len_min": 601,
+   "q": true,
+   "p_mean": false
+  },
+  "chronos2_small_zs": {
+   "h": 24,
+   "windows": 1000,
+   "seconds": 17.88,
+   "seconds_per_1000": 17.88,
+   "peak_gpu_mb": 117,
+   "ctx_len_max": 5686,
+   "ctx_len_min": 601,
+   "q": true,
+   "p_mean": false
+  },
+  "tirex_zs": {
+   "h": 24,
+   "windows": 1000,
+   "seconds": 119.02,
+   "seconds_per_1000": 119.02,
+   "peak_gpu_mb": 250,
+   "ctx_len_max": 2048,
+   "ctx_len_min": 601,
+   "q": true,
+   "p_mean": true
+  },
+  "flowstate_zs": {
+   "h": 24,
+   "windows": 1000,
+   "seconds": 286.14,
+   "seconds_per_1000": 286.14,
+   "peak_gpu_mb": 2782,
+   "ctx_len_max": 4078,
+   "ctx_len_min": 601,
+   "q": true,
+   "p_mean": true
+  },
+  "timesfm_zs": {
+   "h": 24,
+   "windows": 1000,
+   "seconds": 113.8,
+   "seconds_per_1000": 113.8,
+   "peak_gpu_mb": 958,
+   "ctx_len_max": 5686,
+   "ctx_len_min": 601,
+   "q": true,
+   "p_mean": true
+  },
+  "timesfm3_zs": {
+   "h": 24,
+   "windows": 1000,
+   "seconds": 232.74,
+   "seconds_per_1000": 232.74,
+   "peak_gpu_mb": 2154,
+   "ctx_len_max": 5686,
+   "ctx_len_min": 601,
+   "q": true,
+   "p_mean": false
+  },
+  "ttm_zs": {
+   "h": 24,
+   "windows": 1000,
+   "seconds": 0.16,
+   "seconds_per_1000": 0.16,
+   "peak_gpu_mb": 17,
+   "ctx_len_max": 512,
+   "ctx_len_min": 512,
+   "q": false,
+   "p_mean": false
+  }
+ }
+}

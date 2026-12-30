@@ -1,0 +1,55 @@
+{
+  "dataset": "nab_twitter",
+  "model": "dlinear",
+  "horizon": 1,
+  "chosen": {
+    "input_chunk_length": 168,
+    "n_epochs": 10,
+    "batch_size": 64,
+    "lr": 0.001,
+    "patience": 4,
+    "kernel_size": 13
+  },
+  "val_rmse": 0.6899396379121737,
+  "search_space": [
+    {
+      "kernel_size": 13
+    },
+    {
+      "kernel_size": 25
+    }
+  ],
+  "all_results": [
+    {
+      "candidate": {
+        "input_chunk_length": 168,
+        "n_epochs": 10,
+        "batch_size": 64,
+        "lr": 0.001,
+        "patience": 4,
+        "kernel_size": 13
+      },
+      "val_rmse": 0.6899396379121737,
+      "fit_s": 0.20507719299348537,
+      "predict_s": 0.11505670599581208,
+      "n_params": 338,
+      "status": "ok"
+    },
+    {
+      "candidate": {
+        "input_chunk_length": 168,
+        "n_epochs": 10,
+        "batch_size": 64,
+        "lr": 0.001,
+        "patience": 4,
+        "kernel_size": 25
+      },
+      "val_rmse": 0.6901143642878216,
+      "fit_s": 0.1698712700017495,
+      "predict_s": 0.11827852499845903,
+      "n_params": 338,
+      "status": "ok"
+    }
+  ],
+  "elapsed_seconds": 0.6086210880021099
+}

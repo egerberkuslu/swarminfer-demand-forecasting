@@ -1,0 +1,291 @@
+{
+ "registration": "REPAIR_PREREG_REV1.md section 5.1 (D2: screens on the admissible cache)",
+ "salt": "REV1-2026-12-07",
+ "parts": {
+  "train": [
+   0,
+   4031
+  ],
+  "vala": [
+   4031,
+   4703
+  ],
+  "valb": [
+   4703,
+   5710
+  ],
+  "test": [
+   5710,
+   6718
+  ]
+ },
+ "rules": {
+  "missing_max": 0.05,
+  "zero_max": 0.05,
+  "median_train_gt": 0,
+  "min_test_windows_h6": 690,
+  "need_context": 512,
+  "near_copy_r": 0.95,
+  "caps": [
+   15,
+   5
+  ],
+  "caps_if_fewer_than_40": [
+   20,
+   6
+  ]
+ },
+ "use_union": {
+  "use_list_files": 59,
+  "ids_marked_used_any_level": 9123,
+  "admissible_marked_used": 8086,
+  "admissible_unused": 4743,
+  "data_map_unused": 5723,
+  "difference_vs_data_map": -980,
+  "admissible_marked_per_source": {
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_fm/pool_afm_manifest.json": 40,
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_fm10/pool_afm10_manifest.json": 40,
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_fm4/pool_afm4_manifest.json": 40,
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_fm5/pool_afm5_manifest.json": 40,
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_fm6/pool_afm6_manifest.json": 40,
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_fm7/pool_afm7_manifest.json": 35,
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_fm8/pool_afm8_manifest.json": 40,
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_fm9/pool_afm9_manifest.json": 40,
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_q1/pool_aq1.json": 139,
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_q1/pool_aq1_manifest.json": 139,
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_q1/pool_pilot.json": 40,
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_sota/pool_asota_manifest.json": 80,
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/lift/pool_lift_ids.json": 4907,
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/lift_repair/pool_repair_ids.json": 1029,
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-11-01/paper_a/eqfm2/pool_eqfm2.json": 105,
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-11-01/paper_a/eqfm2/pool_eqfm2_counts.json": 185,
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-11-01/paper_a/eqfm2/pool_eqfm2_manifest.json": 105,
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-11-01/paper_a/eqfm2/pool_eqfm2_r.json": 80,
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-11-01/paper_a/eqfm2/pool_eqfm2_r_manifest.json": 80,
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/fresh_cells/reserved_series.json": 5969,
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round10/pool10_manifest.json": 105,
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round10/reserved_round10.json": 105,
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round11/pool11_manifest.json": 105,
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round11/reserved_round11.json": 105,
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round12/pool12_manifest.json": 105,
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round12/reserved_round12.json": 105,
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round13/pool13_manifest.json": 105,
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round13/reserved_round13.json": 105,
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_a/contract/POOL_EQFM2_IDS.json": 185,
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_a/contract/POOL_ESOTA_IDS.json": 80,
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_a/contract/POOL_LIFT_IDS.json": 4907,
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_a/contract/POOL_LIFT_R1_IDS.json": 1029,
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/contract/POOL_FG6_IDS.json": 107,
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/contract/POOL_FGSOTA_IDS.json": 106,
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair15/pool_f15.json": 292,
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair19/pool_f19.json": 265,
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair19/used_ids_r19.json": 21,
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair19/used_ids_r19_build.json": 34,
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair22/pool_f22.json": 106,
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair22/used_ids_r22_build.json": 82,
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair23/pool_f23.json": 109,
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair23/used_ids_r23_build.json": 193,
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair8/pool_f8.json": 338,
+   "name walk (Z, thesis, ~/papers)": 2269
+  },
+  "admissible_marked_only_by_this_source": {
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair15/pool_f15.json": 7,
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair19/pool_f19.json": 104,
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair23/pool_f23.json": 2,
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair8/pool_f8.json": 8
+  }
+ },
+ "counts_per_rule": [
+  {
+   "rule": "admissible (round-10 cache)",
+   "pass": 12829
+  },
+  {
+   "rule": "in no use list",
+   "pass": 4743
+  },
+  {
+   "rule": "with a relationship record (institution, subnet)",
+   "pass": 4743
+  },
+  {
+   "rule": "missing share <= 0.05 and zero share <= 0.05 (train + val-A)",
+   "pass": 4686
+  },
+  {
+   "rule": "median of train > 0",
+   "pass": 4686
+  },
+  {
+   "rule": ">= 690 test windows at h = 6 (3.2, 3.3; time stamps and missingness only)",
+   "pass": 4568
+  },
+  {
+   "rule": "near-copy screen: parent institution r < 0.95",
+   "pass": 4568
+  },
+  {
+   "rule": "near-copy screen: every reserved series r < 0.95",
+   "pass": 4520
+  },
+  {
+   "rule": "near-copy screen: every already accepted series r < 0.95",
+   "pass": 4518
+  },
+  {
+   "rule": "institution cap 15",
+   "pass": 3054
+  },
+  {
+   "rule": "subnet cap 5",
+   "pass": 72
+  }
+ ],
+ "caps_used": [
+  15,
+  5
+ ],
+ "result_with_caps_15_5": {
+  "caps": [
+   15,
+   5
+  ],
+  "accepted": 72
+ },
+ "fallback_needed": false,
+ "n_selected": 72,
+ "allocation_institution": {
+  "0": 15,
+  "1": 5,
+  "2": 15,
+  "3": 5,
+  "48": 5,
+  "49": 15,
+  "51": 1,
+  "56": 5,
+  "57": 5,
+  "146": 1
+ },
+ "allocation_subnet": {
+  "0": 5,
+  "6": 5,
+  "7": 1,
+  "10": 3,
+  "13": 1,
+  "17": 5,
+  "30": 1,
+  "36": 1,
+  "54": 1,
+  "58": 1,
+  "70": 5,
+  "106": 3,
+  "107": 2,
+  "117": 1,
+  "126": 5,
+  "200": 5,
+  "202": 5,
+  "203": 4,
+  "205": 1,
+  "206": 4,
+  "208": 1,
+  "214": 1,
+  "241": 5,
+  "242": 5,
+  "377": 1
+ },
+ "n_subnets": 25,
+ "candidates_after_rules_a_to_c_per_institution": {
+  "0": 449,
+  "1": 718,
+  "2": 825,
+  "3": 261,
+  "48": 1291,
+  "49": 717,
+  "51": 1,
+  "56": 35,
+  "57": 269,
+  "146": 1,
+  "168": 1
+ },
+ "parent_series_missing_for": 0,
+ "reference_series_of_near_copy_screen": {
+  "reserved_literal": 6531,
+  "all_used_diagnostic": 9915
+ },
+ "selected_failing_screen_against_all_used_series": 0,
+ "unused_text_check": {
+  "clean": true,
+  "files_naming_a_selected_id": {}
+ },
+ "inputs_sha256": {
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/fresh_cells/cache/cesnet_ipfull_admissible_hourly.parquet": "cdb76072908a73cd9fd0ef0721015c05112cb8212d18363e2e937468e44606a3",
+  "/home/ege/Desktop/zaman-serisi-yayin/data/raw/cesnet_ts24_extra/ids_relationship.csv": "559f99f3cbe0eedf24ba3926aeae0fd88172c2ea62ef7b2327a1888ecb1516bd",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/fresh_cells/cache/cesnet_institutions_hourly.parquet": "98c1ba22ce56b0606ed82e1df5f6a336a42d8963aad0bdc74a0e7e599218c6a6",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/fresh_cells/cache/cesnet_subnets_hourly.parquet": "4b1a292023e2e445997deeff3e6107cb822f7c065239f18b3a0bf4c2e43f3461",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/fresh_cells/cache/cesnet_ips_hourly.parquet": "59ed2ff5bcac7e991a0d500fbfa4978dd0bd71b63b3f1bc7fd616b08ee3800f6",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/fresh_cells/reserved_series.json": "8853fa06622f5ba9365f6d377b49747d5f4c76fba4dbd1fce1c9c30cd28da3e6",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round10/scan10_info.json": "33e5375270f3e0b9b62fcf5b3c5e4bebfafac785844b607b35d6d5977c501e01",
+  "use_list_files": {
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_fm/pool_afm_manifest.json": "3c94a6bc08c82239978c800dc1f1a28f8c0a5aed350a15fbb74d06c42e4e0270",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_fm10/pool_afm10_manifest.json": "ff3cb1983f5d7f9bf85ddaee161e6ea6ede0133e40b55559200a72802d8e58e7",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_fm4/pool_afm4_manifest.json": "1a1c2f0217619c9f2f8b9340f3565ad1e03b32eef4d784eea340e9fedfcf8974",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_fm5/pool_afm5_manifest.json": "2c749aed8d586e64d710589106b7673df104df0eebb4a129bf6613ba458dbb82",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_fm6/pool_afm6_manifest.json": "e690c3885a1231a3c68aeb0817f1f86f48113ec98cceb9d9d789157e5477e272",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_fm7/pool_afm7_manifest.json": "152426679dac72d88675df02267f6ff9e39c04d3a6f3cda7e0719cdbda787f2e",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_fm8/pool_afm8_manifest.json": "7fb05795879a245063ad0665e430b427c1b59f13f74538df70d544d50fca9100",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_fm9/pool_afm9_manifest.json": "0dfd7d7aa6d9a546c1aad3f0395f5ffb3d802581300ec85ce50e11e571b05f6b",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_q1/pool_aq1.json": "a2f7c45ac4c19211011ec72a64b680783958930447de55eb9335993c01a6d3a9",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_q1/pool_aq1_manifest.json": "1f7cb9f6df138d464c71880c3882abf38ff8cfcb52f2257695346194e4763d5c",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_q1/pool_pilot.json": "0c69bfd0625bc3d83b4c30addb0b5cb8d53c4c61c6682c74602e8daca90f363d",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_sota/pool_asota_manifest.json": "1c3737668343ca55872c4bc82cc50e931d17769d4e653bf5c87ccc82e8ecae20",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/lift/pool_lift_counts.json": "c73d8e831fa93979e2f3555a4b366d1a82075e283f5a0b7e1779c72ef688ae33",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/lift/pool_lift_ids.json": "cfac32ef4a5aeddffeb46acedc54d590b8c22fe28888c53a98202e1d9f46cb67",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/lift_repair/pool_repair_ids.json": "3b05b0fee91483da0461f550e5b7567ca6c661877c0be565ac43589c65b3e22a",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-11-01/paper_a/eqfm2/pool_eqfm2.json": "681c06a23bdedcc0d95517bcbc29b369f14ac068983e08e461b036dc6dc43e43",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-11-01/paper_a/eqfm2/pool_eqfm2_counts.json": "5a282153cf92e80026709a82222c9a5b7038846acaa02a6fd8a430f43e8e8110",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-11-01/paper_a/eqfm2/pool_eqfm2_manifest.json": "a996f27873bb00e4268ba2f40851696d63c4828052c63c1971ce155ab327ba79",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-11-01/paper_a/eqfm2/pool_eqfm2_r.json": "f5fa0deafff0613448f41be0c1bcf5c6ef330d38f2901c3b1ddf4b5cd448fb20",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-11-01/paper_a/eqfm2/pool_eqfm2_r_manifest.json": "bd0e263e0164002f04916751784ef7962e56ad1c81c814ab7443ad3962ff9a82",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/fresh_cells/partition_F.json": "f39e8c16789e733bcb85dc1c3b1e16586ceed6f936529f050a2a6f8e80646df6",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/fresh_cells/pool4_manifest.json": "7988ca52a7c3639558168b3aa1df22c5ad6fcb457761c2f036814aaf4d1aa2e8",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/fresh_cells/pool5_manifest.json": "80dbdaf63c9867a8da89ca34c875b0777632548a7f61a72fd51997a16828cede",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/fresh_cells/pool_manifest.json": "f938864f0c688c16803aa87bda69f4f3a22eddb5a08e41765be811fc29aaa03b",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/fresh_cells/reserved_series.json": "8853fa06622f5ba9365f6d377b49747d5f4c76fba4dbd1fce1c9c30cd28da3e6",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round10/pool10_manifest.json": "dae9794889107f5489999feac7a2d84a5ee342e70a41b49075739139c8ef7225",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round10/reserved_round10.json": "b65585eecfbdcd6778686c2eeef468dcf12bc9dbd5fcbe171b57fef351705797",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round11/pool11_manifest.json": "a223d2a130eb221f0610de7b527e09449b576d98a5d8a32b4fcd7277c365e495",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round11/reserved_round11.json": "864864e2e9149e4f438beeb94157a0d9697071ac2420acc0986e9b27acd6d556",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round12/pool12_manifest.json": "a761330fb9435341643bee80628f20c5e7a78388365f13e1b5b6d4b29b9d4153",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round12/reserved_round12.json": "e03cfd68ea1432c31c4168b46131c892d06edf3dd5d110dc609e03830f9354e2",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round13/pool13_manifest.json": "dab7b8b3c3cb906d12409fde1fa82a1d9bbcbc7cba39b172c13aeedcc223b668",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round13/reserved_round13.json": "8acc6f9bb3fde1cf8ab9954184351886da063a4974dd0e1e607aad9ad65d78d6",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round6/pool6_manifest.json": "46757dcba4b7e748972f3adc5b22840436cb721e64ecb1c262e6763f3ac1db86",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round6/reserved_round6_M.json": "11d6a77079252b5cf7bb4a6f821afbeb43ca7ce60fc6e070db4f45e65d19a314",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round7/pool7_manifest.json": "f89b0ef26fa86759f41e7bf51b70392a741ab5ecb37201cac6a69323ed4d05d0",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round7/reserved_round7.json": "ec415961f1248df2b445815be9d80621497bf2f36b4c6840517603795ce34857",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round8/pool8_manifest.json": "4c6171f934162882641e9c15de88d840dd3dbe84d698e3112f30b718ebc32141",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round8/reserved_round8.json": "c1580889ba62cf47d136b783e0d891f1de3a0aef9ae3cd4e04019849557e2203",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round9/pool9_manifest.json": "d244fea430fb3e8e0c58b461acd46bc30ed935470715f0d003a614144e4ea35f",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round9/reserved_round9.json": "29d475de527f06d2559ec6600cf61ddd627d9ded1810c51f282a5265bfce2809",
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_a/contract/POOL_EQFM2_IDS.json": "4e34c4fd3ee772fd13caf04f097c268aace7d58b79c11389bf99b4a2c926a1ee",
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_a/contract/POOL_ESOTA_IDS.json": "63d434fabce027397c8e55b9234b9746ad1710e9403ef2a73766e0e4a8bed315",
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_a/contract/POOL_LIFT_IDS.json": "cfac32ef4a5aeddffeb46acedc54d590b8c22fe28888c53a98202e1d9f46cb67",
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_a/contract/POOL_LIFT_R1_IDS.json": "3b05b0fee91483da0461f550e5b7567ca6c661877c0be565ac43589c65b3e22a",
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/contract/POOL_FG6_IDS.json": "bf058576324bc0cf70efd73aba93a0f55ea254ed018270fa7f797d18c06effda",
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/contract/POOL_FGSOTA_IDS.json": "99e4f2efaf9bd6f9c83e4433b6931d0936bb872bae24d89254685066d3354ecc",
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair15/pool_f15.json": "9ad905976eafce71200d771af6013acdcbe69195d8fe44936d01c56e155250c6",
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair19/pool_f19.json": "1e8314da279548d1770ca4e5a375276f73070fa10f3733b59933a94b06e7cf0d",
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair19/used_ids_r19.json": "d0cf87e6f2c1ab07fbe012bce91dc93ed6d36b8ef44982ad95e622c2b37ebdb0",
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair19/used_ids_r19_build.json": "7838eb683435f98d8efaf16fb667849b9698afe800ed9a6379072fdf59d5c9df",
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair22/pool_f22.json": "b434c832e10cf7e33544c94d69d7815f35ab9661a5bf84764dbf027bb09f1250",
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair22/used_ids_r22_build.json": "b94fc1fc28688233fb282fda849b1820a21443c1d1baab0e1f9f9a60d28f009a",
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair23/pool_f23.json": "07b33caf44133dfcab0d1bf786982376ee8109e6b3fbe57d16009ba39365c47f",
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair23/used_ids_r23_build.json": "0bd9e36c9d5ac0c01065e919f478a51d7fdf2d65891a76c8ce1340037d126520",
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair7/pool_f7.json": "1cfd3b63e56354966400647558c0234cce07bbde0fd6b13c2ca9c171b0c824dd",
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair7/reserved_round7_F.json": "35ea18be97af065c113e42505ab3359e7c47ba879136466c7bf1eafe6b1e399a",
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair8/pool_f8.json": "39059bb2a6a0179573c563ee8a8319e5e15b4071442873edee68d9a29d451a09",
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_g/g2/pooled.json": "67c29e3ab8c2d96dd8b94dcbce491c61ddf2790c29b32ac69eb6b8b1a9e898d7"
+  }
+ },
+ "seconds": 42
+}

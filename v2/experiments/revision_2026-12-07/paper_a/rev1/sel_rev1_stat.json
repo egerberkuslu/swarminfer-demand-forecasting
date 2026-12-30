@@ -1,0 +1,3081 @@
+{
+ "choices": {
+  "arima": {
+   "abilene": {
+    "1": {
+     "chosen": {
+      "length": 512,
+      "model": "arima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "arima"
+       },
+       "vala_rmse": 0.21530607268347288
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "arima"
+       },
+       "vala_rmse": 0.2113461361039769
+      }
+     ]
+    },
+    "12": {
+     "chosen": {
+      "length": 512,
+      "model": "arima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "arima"
+       },
+       "vala_rmse": 0.4669153157764861
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "arima"
+       },
+       "vala_rmse": 0.4378635491781221
+      }
+     ]
+    },
+    "24": {
+     "chosen": {
+      "length": 512,
+      "model": "arima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "arima"
+       },
+       "vala_rmse": 0.5086816095176026
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "arima"
+       },
+       "vala_rmse": 0.4853115723544947
+      }
+     ]
+    },
+    "3": {
+     "chosen": {
+      "length": 512,
+      "model": "arima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "arima"
+       },
+       "vala_rmse": 0.30513877466150263
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "arima"
+       },
+       "vala_rmse": 0.29877731270051094
+      }
+     ]
+    },
+    "6": {
+     "chosen": {
+      "length": 512,
+      "model": "arima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "arima"
+       },
+       "vala_rmse": 0.3783055136095531
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "arima"
+       },
+       "vala_rmse": 0.3692547594022547
+      }
+     ]
+    }
+   },
+   "cesnet": {
+    "1": {
+     "chosen": {
+      "length": 512,
+      "model": "arima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "arima"
+       },
+       "vala_rmse": 0.29479165684922753
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "arima"
+       },
+       "vala_rmse": 0.2887552795956455
+      }
+     ]
+    },
+    "12": {
+     "chosen": {
+      "length": 168,
+      "model": "arima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "arima"
+       },
+       "vala_rmse": 0.7241923092012015
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "arima"
+       },
+       "vala_rmse": 0.7594551122642355
+      }
+     ]
+    },
+    "24": {
+     "chosen": {
+      "length": 168,
+      "model": "arima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "arima"
+       },
+       "vala_rmse": 0.7727771930901247
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "arima"
+       },
+       "vala_rmse": 0.8019011597111751
+      }
+     ]
+    },
+    "3": {
+     "chosen": {
+      "length": 512,
+      "model": "arima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "arima"
+       },
+       "vala_rmse": 0.4527819158033928
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "arima"
+       },
+       "vala_rmse": 0.4359004989973801
+      }
+     ]
+    },
+    "6": {
+     "chosen": {
+      "length": 512,
+      "model": "arima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "arima"
+       },
+       "vala_rmse": 0.612796560575609
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "arima"
+       },
+       "vala_rmse": 0.5999567223473541
+      }
+     ]
+    }
+   },
+   "geant": {
+    "1": {
+     "chosen": {
+      "length": 168,
+      "model": "arima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "arima"
+       },
+       "vala_rmse": 0.08296550609992585
+      }
+     ]
+    },
+    "12": {
+     "chosen": {
+      "length": 168,
+      "model": "arima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "arima"
+       },
+       "vala_rmse": 0.19061254890771342
+      }
+     ]
+    },
+    "24": {
+     "chosen": {
+      "length": 168,
+      "model": "arima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "arima"
+       },
+       "vala_rmse": 0.20775780225176463
+      }
+     ]
+    },
+    "3": {
+     "chosen": {
+      "length": 168,
+      "model": "arima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "arima"
+       },
+       "vala_rmse": 0.11852951335919626
+      }
+     ]
+    },
+    "6": {
+     "chosen": {
+      "length": 168,
+      "model": "arima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "arima"
+       },
+       "vala_rmse": 0.15488412397974413
+      }
+     ]
+    }
+   },
+   "nab_aws_cpu": {
+    "1": {
+     "chosen": {
+      "length": 512,
+      "model": "arima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "arima"
+       },
+       "vala_rmse": 0.8721122232136045
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "arima"
+       },
+       "vala_rmse": 0.8670451348841292
+      }
+     ]
+    },
+    "12": {
+     "chosen": {
+      "length": 512,
+      "model": "arima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "arima"
+       },
+       "vala_rmse": 0.8466083351394718
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "arima"
+       },
+       "vala_rmse": 0.8389305016549867
+      }
+     ]
+    },
+    "24": {
+     "chosen": {
+      "length": 512,
+      "model": "arima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "arima"
+       },
+       "vala_rmse": 0.8911316985000208
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "arima"
+       },
+       "vala_rmse": 0.8836842687930037
+      }
+     ]
+    },
+    "3": {
+     "chosen": {
+      "length": 512,
+      "model": "arima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "arima"
+       },
+       "vala_rmse": 0.8818531465505044
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "arima"
+       },
+       "vala_rmse": 0.8727457847289473
+      }
+     ]
+    },
+    "6": {
+     "chosen": {
+      "length": 512,
+      "model": "arima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "arima"
+       },
+       "vala_rmse": 0.8723017240135518
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "arima"
+       },
+       "vala_rmse": 0.8674627808690051
+      }
+     ]
+    }
+   },
+   "nab_twitter": {
+    "1": {
+     "chosen": {
+      "length": 512,
+      "model": "arima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "arima"
+       },
+       "vala_rmse": 0.4647612084615914
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "arima"
+       },
+       "vala_rmse": 0.45725127056500103
+      }
+     ]
+    },
+    "12": {
+     "chosen": {
+      "length": 512,
+      "model": "arima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "arima"
+       },
+       "vala_rmse": 0.5122837739756091
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "arima"
+       },
+       "vala_rmse": 0.49154131797857115
+      }
+     ]
+    },
+    "24": {
+     "chosen": {
+      "length": 512,
+      "model": "arima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "arima"
+       },
+       "vala_rmse": 0.5067126770016145
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "arima"
+       },
+       "vala_rmse": 0.48502537927780176
+      }
+     ]
+    },
+    "3": {
+     "chosen": {
+      "length": 512,
+      "model": "arima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "arima"
+       },
+       "vala_rmse": 0.4870449794516854
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "arima"
+       },
+       "vala_rmse": 0.4680265505966142
+      }
+     ]
+    },
+    "6": {
+     "chosen": {
+      "length": 512,
+      "model": "arima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "arima"
+       },
+       "vala_rmse": 0.5024759756413469
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "arima"
+       },
+       "vala_rmse": 0.4817306283745814
+      }
+     ]
+    }
+   }
+  },
+  "farima": {
+   "abilene": {
+    "1": {
+     "chosen": {
+      "length": 512,
+      "model": "farima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "farima"
+       },
+       "vala_rmse": 0.28878050099371405
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "farima"
+       },
+       "vala_rmse": 0.23056163667168886
+      }
+     ]
+    },
+    "12": {
+     "chosen": {
+      "length": 512,
+      "model": "farima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "farima"
+       },
+       "vala_rmse": 0.46271536529337004
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "farima"
+       },
+       "vala_rmse": 0.4216614778536262
+      }
+     ]
+    },
+    "24": {
+     "chosen": {
+      "length": 512,
+      "model": "farima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "farima"
+       },
+       "vala_rmse": 0.567069486658402
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "farima"
+       },
+       "vala_rmse": 0.46439663264281306
+      }
+     ]
+    },
+    "3": {
+     "chosen": {
+      "length": 512,
+      "model": "farima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "farima"
+       },
+       "vala_rmse": 0.37103064596211716
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "farima"
+       },
+       "vala_rmse": 0.30580015462053994
+      }
+     ]
+    },
+    "6": {
+     "chosen": {
+      "length": 512,
+      "model": "farima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "farima"
+       },
+       "vala_rmse": 0.41291867434215024
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "farima"
+       },
+       "vala_rmse": 0.3638231669039742
+      }
+     ]
+    }
+   },
+   "cesnet": {
+    "1": {
+     "chosen": {
+      "length": 512,
+      "model": "farima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "farima"
+       },
+       "vala_rmse": 0.3003031434779615
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "farima"
+       },
+       "vala_rmse": 0.293198844471068
+      }
+     ]
+    },
+    "12": {
+     "chosen": {
+      "length": 512,
+      "model": "farima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "farima"
+       },
+       "vala_rmse": 0.7196538427960997
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "farima"
+       },
+       "vala_rmse": 0.7027495353851801
+      }
+     ]
+    },
+    "24": {
+     "chosen": {
+      "length": 512,
+      "model": "farima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "farima"
+       },
+       "vala_rmse": 0.7660598361946382
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "farima"
+       },
+       "vala_rmse": 0.7569042636314566
+      }
+     ]
+    },
+    "3": {
+     "chosen": {
+      "length": 512,
+      "model": "farima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "farima"
+       },
+       "vala_rmse": 0.4544209893717487
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "farima"
+       },
+       "vala_rmse": 0.43829725445923945
+      }
+     ]
+    },
+    "6": {
+     "chosen": {
+      "length": 512,
+      "model": "farima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "farima"
+       },
+       "vala_rmse": 0.6147167909936406
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "farima"
+       },
+       "vala_rmse": 0.5885439178937387
+      }
+     ]
+    }
+   },
+   "geant": {
+    "1": {
+     "chosen": {
+      "length": 168,
+      "model": "farima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "farima"
+       },
+       "vala_rmse": 0.08240995021615248
+      }
+     ]
+    },
+    "12": {
+     "chosen": {
+      "length": 168,
+      "model": "farima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "farima"
+       },
+       "vala_rmse": 0.19147313376318134
+      }
+     ]
+    },
+    "24": {
+     "chosen": {
+      "length": 168,
+      "model": "farima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "farima"
+       },
+       "vala_rmse": 0.212649633455773
+      }
+     ]
+    },
+    "3": {
+     "chosen": {
+      "length": 168,
+      "model": "farima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "farima"
+       },
+       "vala_rmse": 0.11801070518449813
+      }
+     ]
+    },
+    "6": {
+     "chosen": {
+      "length": 168,
+      "model": "farima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "farima"
+       },
+       "vala_rmse": 0.15534938005912696
+      }
+     ]
+    }
+   },
+   "nab_aws_cpu": {
+    "1": {
+     "chosen": {
+      "length": 512,
+      "model": "farima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "farima"
+       },
+       "vala_rmse": 0.8755024707391111
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "farima"
+       },
+       "vala_rmse": 0.8717830677662813
+      }
+     ]
+    },
+    "12": {
+     "chosen": {
+      "length": 512,
+      "model": "farima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "farima"
+       },
+       "vala_rmse": 0.8437383714163
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "farima"
+       },
+       "vala_rmse": 0.8293996517649472
+      }
+     ]
+    },
+    "24": {
+     "chosen": {
+      "length": 512,
+      "model": "farima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "farima"
+       },
+       "vala_rmse": 0.8763390992451754
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "farima"
+       },
+       "vala_rmse": 0.8538682835826876
+      }
+     ]
+    },
+    "3": {
+     "chosen": {
+      "length": 512,
+      "model": "farima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "farima"
+       },
+       "vala_rmse": 0.8814819349683195
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "farima"
+       },
+       "vala_rmse": 0.8706370037473877
+      }
+     ]
+    },
+    "6": {
+     "chosen": {
+      "length": 512,
+      "model": "farima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "farima"
+       },
+       "vala_rmse": 0.8763061417379294
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "farima"
+       },
+       "vala_rmse": 0.8698011384184411
+      }
+     ]
+    }
+   },
+   "nab_twitter": {
+    "1": {
+     "chosen": {
+      "length": 512,
+      "model": "farima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "farima"
+       },
+       "vala_rmse": 0.4637019366731005
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "farima"
+       },
+       "vala_rmse": 0.45710658268757337
+      }
+     ]
+    },
+    "12": {
+     "chosen": {
+      "length": 512,
+      "model": "farima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "farima"
+       },
+       "vala_rmse": 0.5116490217059616
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "farima"
+       },
+       "vala_rmse": 0.48727962682283693
+      }
+     ]
+    },
+    "24": {
+     "chosen": {
+      "length": 512,
+      "model": "farima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "farima"
+       },
+       "vala_rmse": 0.5003722776112218
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "farima"
+       },
+       "vala_rmse": 0.47691404747252625
+      }
+     ]
+    },
+    "3": {
+     "chosen": {
+      "length": 512,
+      "model": "farima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "farima"
+       },
+       "vala_rmse": 0.4856420513174087
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "farima"
+       },
+       "vala_rmse": 0.46707201749570487
+      }
+     ]
+    },
+    "6": {
+     "chosen": {
+      "length": 512,
+      "model": "farima"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "farima"
+       },
+       "vala_rmse": 0.5020550548735668
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "farima"
+       },
+       "vala_rmse": 0.4780766360563981
+      }
+     ]
+    }
+   }
+  },
+  "fixed": {
+   "naive": {
+    "length": 168,
+    "model": "naive"
+   },
+   "seasonal_naive": {
+    "length": 168,
+    "model": "seasonal_naive"
+   }
+  },
+  "holt_winters": {
+   "abilene": {
+    "1": {
+     "chosen": {
+      "length": 512,
+      "model": "holt_winters"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.2091212734584981
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.20111507161382805
+      }
+     ]
+    },
+    "12": {
+     "chosen": {
+      "length": 512,
+      "model": "holt_winters"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.3508637521705266
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.35023207090695396
+      }
+     ]
+    },
+    "24": {
+     "chosen": {
+      "length": 512,
+      "model": "holt_winters"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.4142682149814034
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.4109897782978659
+      }
+     ]
+    },
+    "3": {
+     "chosen": {
+      "length": 512,
+      "model": "holt_winters"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.264295751954123
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.2585298962815525
+      }
+     ]
+    },
+    "6": {
+     "chosen": {
+      "length": 512,
+      "model": "holt_winters"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.30027480552406743
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.2994034948591698
+      }
+     ]
+    }
+   },
+   "cesnet": {
+    "1": {
+     "chosen": {
+      "length": 168,
+      "model": "holt_winters"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.2805649489240306
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.28463788659563777
+      }
+     ]
+    },
+    "12": {
+     "chosen": {
+      "length": 168,
+      "model": "holt_winters"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.5766822251896412
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.6552059744402349
+      }
+     ]
+    },
+    "24": {
+     "chosen": {
+      "length": 168,
+      "model": "holt_winters"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.6327561693614687
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.7027771105515938
+      }
+     ]
+    },
+    "3": {
+     "chosen": {
+      "length": 168,
+      "model": "holt_winters"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.37730934498335017
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.4082905603038742
+      }
+     ]
+    },
+    "6": {
+     "chosen": {
+      "length": 168,
+      "model": "holt_winters"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.4805607249513525
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.5407742088988112
+      }
+     ]
+    }
+   },
+   "geant": {
+    "1": {
+     "chosen": {
+      "length": 168,
+      "model": "holt_winters"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.08385460262048987
+      }
+     ]
+    },
+    "12": {
+     "chosen": {
+      "length": 168,
+      "model": "holt_winters"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.16727826139319432
+      }
+     ]
+    },
+    "24": {
+     "chosen": {
+      "length": 168,
+      "model": "holt_winters"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.23019757780380348
+      }
+     ]
+    },
+    "3": {
+     "chosen": {
+      "length": 168,
+      "model": "holt_winters"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.11063604879257553
+      }
+     ]
+    },
+    "6": {
+     "chosen": {
+      "length": 168,
+      "model": "holt_winters"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.13456885874634572
+      }
+     ]
+    }
+   },
+   "nab_aws_cpu": {
+    "1": {
+     "chosen": {
+      "length": 512,
+      "model": "holt_winters"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.929743283316939
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.8915362042136175
+      }
+     ]
+    },
+    "12": {
+     "chosen": {
+      "length": 512,
+      "model": "holt_winters"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.9131568807115973
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.8623204736537038
+      }
+     ]
+    },
+    "24": {
+     "chosen": {
+      "length": 512,
+      "model": "holt_winters"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.9666846040963669
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.9121019362272775
+      }
+     ]
+    },
+    "3": {
+     "chosen": {
+      "length": 512,
+      "model": "holt_winters"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.9330212177670659
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.8970890720808563
+      }
+     ]
+    },
+    "6": {
+     "chosen": {
+      "length": 512,
+      "model": "holt_winters"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.9246490322943055
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.8842882817415038
+      }
+     ]
+    }
+   },
+   "nab_twitter": {
+    "1": {
+     "chosen": {
+      "length": 512,
+      "model": "holt_winters"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.5559193063016292
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.4775880309779677
+      }
+     ]
+    },
+    "12": {
+     "chosen": {
+      "length": 512,
+      "model": "holt_winters"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.6164644013271656
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.5103787846299308
+      }
+     ]
+    },
+    "24": {
+     "chosen": {
+      "length": 512,
+      "model": "holt_winters"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.5749029073893002
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.4954414542213864
+      }
+     ]
+    },
+    "3": {
+     "chosen": {
+      "length": 512,
+      "model": "holt_winters"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.5795523168708815
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.48824116573485593
+      }
+     ]
+    },
+    "6": {
+     "chosen": {
+      "length": 512,
+      "model": "holt_winters"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.5989906854593247
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "holt_winters"
+       },
+       "vala_rmse": 0.4907085181165854
+      }
+     ]
+    }
+   }
+  },
+  "theta": {
+   "abilene": {
+    "1": {
+     "chosen": {
+      "length": 512,
+      "model": "theta"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "theta"
+       },
+       "vala_rmse": 0.21058469130172153
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "theta"
+       },
+       "vala_rmse": 0.20292315001466035
+      }
+     ]
+    },
+    "12": {
+     "chosen": {
+      "length": 512,
+      "model": "theta"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "theta"
+       },
+       "vala_rmse": 0.449686465290666
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "theta"
+       },
+       "vala_rmse": 0.35372079606801426
+      }
+     ]
+    },
+    "24": {
+     "chosen": {
+      "length": 512,
+      "model": "theta"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "theta"
+       },
+       "vala_rmse": 0.499393387402806
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "theta"
+       },
+       "vala_rmse": 0.41382757760499456
+      }
+     ]
+    },
+    "3": {
+     "chosen": {
+      "length": 512,
+      "model": "theta"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "theta"
+       },
+       "vala_rmse": 0.2921610756908721
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "theta"
+       },
+       "vala_rmse": 0.26118661246811703
+      }
+     ]
+    },
+    "6": {
+     "chosen": {
+      "length": 512,
+      "model": "theta"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "theta"
+       },
+       "vala_rmse": 0.3597296077381553
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "theta"
+       },
+       "vala_rmse": 0.30188242909344787
+      }
+     ]
+    }
+   },
+   "cesnet": {
+    "1": {
+     "chosen": {
+      "length": 168,
+      "model": "theta"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "theta"
+       },
+       "vala_rmse": 0.28286991956918306
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "theta"
+       },
+       "vala_rmse": 0.2840690490006869
+      }
+     ]
+    },
+    "12": {
+     "chosen": {
+      "length": 168,
+      "model": "theta"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "theta"
+       },
+       "vala_rmse": 0.6244645481639275
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "theta"
+       },
+       "vala_rmse": 0.6526319887269063
+      }
+     ]
+    },
+    "24": {
+     "chosen": {
+      "length": 168,
+      "model": "theta"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "theta"
+       },
+       "vala_rmse": 0.6797810286991443
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "theta"
+       },
+       "vala_rmse": 0.6981635476960492
+      }
+     ]
+    },
+    "3": {
+     "chosen": {
+      "length": 168,
+      "model": "theta"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "theta"
+       },
+       "vala_rmse": 0.3915293078536146
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "theta"
+       },
+       "vala_rmse": 0.40722600923982294
+      }
+     ]
+    },
+    "6": {
+     "chosen": {
+      "length": 168,
+      "model": "theta"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "theta"
+       },
+       "vala_rmse": 0.5098285965110383
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "theta"
+       },
+       "vala_rmse": 0.539245047419829
+      }
+     ]
+    }
+   },
+   "geant": {
+    "1": {
+     "chosen": {
+      "length": 168,
+      "model": "theta"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "theta"
+       },
+       "vala_rmse": 0.08439004912529673
+      }
+     ]
+    },
+    "12": {
+     "chosen": {
+      "length": 168,
+      "model": "theta"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "theta"
+       },
+       "vala_rmse": 0.18144835810536045
+      }
+     ]
+    },
+    "24": {
+     "chosen": {
+      "length": 168,
+      "model": "theta"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "theta"
+       },
+       "vala_rmse": 0.2418229280303247
+      }
+     ]
+    },
+    "3": {
+     "chosen": {
+      "length": 168,
+      "model": "theta"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "theta"
+       },
+       "vala_rmse": 0.11559474891995623
+      }
+     ]
+    },
+    "6": {
+     "chosen": {
+      "length": 168,
+      "model": "theta"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "theta"
+       },
+       "vala_rmse": 0.14451169237584838
+      }
+     ]
+    }
+   },
+   "nab_aws_cpu": {
+    "1": {
+     "chosen": {
+      "length": 168,
+      "model": "theta"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "theta"
+       },
+       "vala_rmse": 0.8710886378521244
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "theta"
+       },
+       "vala_rmse": 0.8935658307882651
+      }
+     ]
+    },
+    "12": {
+     "chosen": {
+      "length": 168,
+      "model": "theta"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "theta"
+       },
+       "vala_rmse": 0.851533673843964
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "theta"
+       },
+       "vala_rmse": 0.8611576781251571
+      }
+     ]
+    },
+    "24": {
+     "chosen": {
+      "length": 168,
+      "model": "theta"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "theta"
+       },
+       "vala_rmse": 0.9015157870229735
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "theta"
+       },
+       "vala_rmse": 0.9085607191467384
+      }
+     ]
+    },
+    "3": {
+     "chosen": {
+      "length": 168,
+      "model": "theta"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "theta"
+       },
+       "vala_rmse": 0.8828911802907742
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "theta"
+       },
+       "vala_rmse": 0.8975045365576421
+      }
+     ]
+    },
+    "6": {
+     "chosen": {
+      "length": 168,
+      "model": "theta"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "theta"
+       },
+       "vala_rmse": 0.8769874920224809
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "theta"
+       },
+       "vala_rmse": 0.8834493071200088
+      }
+     ]
+    }
+   },
+   "nab_twitter": {
+    "1": {
+     "chosen": {
+      "length": 512,
+      "model": "theta"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "theta"
+       },
+       "vala_rmse": 0.5653054468921102
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "theta"
+       },
+       "vala_rmse": 0.48521587297070984
+      }
+     ]
+    },
+    "12": {
+     "chosen": {
+      "length": 512,
+      "model": "theta"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "theta"
+       },
+       "vala_rmse": 0.6523006885932178
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "theta"
+       },
+       "vala_rmse": 0.5491526944754367
+      }
+     ]
+    },
+    "24": {
+     "chosen": {
+      "length": 512,
+      "model": "theta"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "theta"
+       },
+       "vala_rmse": 0.6103899175708075
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "theta"
+       },
+       "vala_rmse": 0.5233993660676368
+      }
+     ]
+    },
+    "3": {
+     "chosen": {
+      "length": 512,
+      "model": "theta"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "theta"
+       },
+       "vala_rmse": 0.5960378327666515
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "theta"
+       },
+       "vala_rmse": 0.5049417206982256
+      }
+     ]
+    },
+    "6": {
+     "chosen": {
+      "length": 512,
+      "model": "theta"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "model": "theta"
+       },
+       "vala_rmse": 0.6243697244037149
+      },
+      {
+       "spec": {
+        "length": 512,
+        "model": "theta"
+       },
+       "vala_rmse": 0.5213640468174268
+      }
+     ]
+    }
+   }
+  },
+  "xgboost": {
+   "abilene": {
+    "1": {
+     "chosen": {
+      "length": 168,
+      "max_depth": 5,
+      "model": "xgboost"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.19703681592676223
+      },
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.19198084200756615
+      },
+      {
+       "spec": {
+        "length": 512,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.1950351560562876
+      },
+      {
+       "spec": {
+        "length": 512,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.19596949407233846
+      }
+     ]
+    },
+    "12": {
+     "chosen": {
+      "length": 168,
+      "max_depth": 5,
+      "model": "xgboost"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.26518659637252884
+      },
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.2635465727700156
+      },
+      {
+       "spec": {
+        "length": 512,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.27220037118552276
+      },
+      {
+       "spec": {
+        "length": 512,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.26705166253960655
+      }
+     ]
+    },
+    "24": {
+     "chosen": {
+      "length": 168,
+      "max_depth": 5,
+      "model": "xgboost"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.2932995156654637
+      },
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.2891848268327848
+      },
+      {
+       "spec": {
+        "length": 512,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.3026458919582823
+      },
+      {
+       "spec": {
+        "length": 512,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.28992790533851726
+      }
+     ]
+    },
+    "3": {
+     "chosen": {
+      "length": 168,
+      "max_depth": 5,
+      "model": "xgboost"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.22584878448275117
+      },
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.22101097381350984
+      },
+      {
+       "spec": {
+        "length": 512,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.23093099357631217
+      },
+      {
+       "spec": {
+        "length": 512,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.23250462582180065
+      }
+     ]
+    },
+    "6": {
+     "chosen": {
+      "length": 168,
+      "max_depth": 5,
+      "model": "xgboost"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.24542432786881072
+      },
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.24087579331322473
+      },
+      {
+       "spec": {
+        "length": 512,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.2511709167048567
+      },
+      {
+       "spec": {
+        "length": 512,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.251583494681625
+      }
+     ]
+    }
+   },
+   "cesnet": {
+    "1": {
+     "chosen": {
+      "length": 168,
+      "max_depth": 5,
+      "model": "xgboost"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.24403660696980256
+      },
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.24088428646122045
+      },
+      {
+       "spec": {
+        "length": 512,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.2494824484155974
+      },
+      {
+       "spec": {
+        "length": 512,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.2541002678106616
+      }
+     ]
+    },
+    "12": {
+     "chosen": {
+      "length": 168,
+      "max_depth": 3,
+      "model": "xgboost"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.41238350473010676
+      },
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.41568403016043715
+      },
+      {
+       "spec": {
+        "length": 512,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.4484489596183054
+      },
+      {
+       "spec": {
+        "length": 512,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.4561665009668742
+      }
+     ]
+    },
+    "24": {
+     "chosen": {
+      "length": 168,
+      "max_depth": 3,
+      "model": "xgboost"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.44689813623698454
+      },
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.45601394166044584
+      },
+      {
+       "spec": {
+        "length": 512,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.48020901166843843
+      },
+      {
+       "spec": {
+        "length": 512,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.489070012478565
+      }
+     ]
+    },
+    "3": {
+     "chosen": {
+      "length": 168,
+      "max_depth": 3,
+      "model": "xgboost"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.3111099864645528
+      },
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.3131402208103075
+      },
+      {
+       "spec": {
+        "length": 512,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.3304812500950095
+      },
+      {
+       "spec": {
+        "length": 512,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.33155138171982634
+      }
+     ]
+    },
+    "6": {
+     "chosen": {
+      "length": 168,
+      "max_depth": 3,
+      "model": "xgboost"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.3642230257666264
+      },
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.3691434532495903
+      },
+      {
+       "spec": {
+        "length": 512,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.39689527600809316
+      },
+      {
+       "spec": {
+        "length": 512,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.402001013388859
+      }
+     ]
+    }
+   },
+   "geant": {
+    "1": {
+     "chosen": {
+      "length": 168,
+      "max_depth": 5,
+      "model": "xgboost"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.13002464553277351
+      },
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.12111207394345744
+      }
+     ]
+    },
+    "12": {
+     "chosen": {
+      "length": 168,
+      "max_depth": 3,
+      "model": "xgboost"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.9780531415045864
+      },
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 1.0228995077358765
+      }
+     ]
+    },
+    "24": {
+     "chosen": {
+      "length": 168,
+      "max_depth": 3,
+      "model": "xgboost"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 1.458137155835687
+      },
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 1.7518013455279828
+      }
+     ]
+    },
+    "3": {
+     "chosen": {
+      "length": 168,
+      "max_depth": 5,
+      "model": "xgboost"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.49033966546188174
+      },
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.4225926166669557
+      }
+     ]
+    },
+    "6": {
+     "chosen": {
+      "length": 168,
+      "max_depth": 5,
+      "model": "xgboost"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.5063171765582579
+      },
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.3359317086038383
+      }
+     ]
+    }
+   },
+   "nab_aws_cpu": {
+    "1": {
+     "chosen": {
+      "length": 512,
+      "max_depth": 5,
+      "model": "xgboost"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 1.2037878682401597
+      },
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 1.1355452840860676
+      },
+      {
+       "spec": {
+        "length": 512,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.9800169842915839
+      },
+      {
+       "spec": {
+        "length": 512,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.9507876319959052
+      }
+     ]
+    },
+    "12": {
+     "chosen": {
+      "length": 512,
+      "max_depth": 5,
+      "model": "xgboost"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 1.0606266108845153
+      },
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 1.0747318561200323
+      },
+      {
+       "spec": {
+        "length": 512,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.9317782803616227
+      },
+      {
+       "spec": {
+        "length": 512,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.9087997487027262
+      }
+     ]
+    },
+    "24": {
+     "chosen": {
+      "length": 512,
+      "max_depth": 5,
+      "model": "xgboost"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 1.1324937438781915
+      },
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 1.1321787028410526
+      },
+      {
+       "spec": {
+        "length": 512,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.9932085783531498
+      },
+      {
+       "spec": {
+        "length": 512,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.9890964990117371
+      }
+     ]
+    },
+    "3": {
+     "chosen": {
+      "length": 512,
+      "max_depth": 5,
+      "model": "xgboost"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 1.1570879210422476
+      },
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 1.175882404137723
+      },
+      {
+       "spec": {
+        "length": 512,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 1.0180058205156108
+      },
+      {
+       "spec": {
+        "length": 512,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.9635739276114865
+      }
+     ]
+    },
+    "6": {
+     "chosen": {
+      "length": 512,
+      "max_depth": 5,
+      "model": "xgboost"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 1.0834932346616877
+      },
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 1.0842550699514577
+      },
+      {
+       "spec": {
+        "length": 512,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 1.006357444030014
+      },
+      {
+       "spec": {
+        "length": 512,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.9579308428031259
+      }
+     ]
+    }
+   },
+   "nab_twitter": {
+    "1": {
+     "chosen": {
+      "length": 168,
+      "max_depth": 3,
+      "model": "xgboost"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.5234220329352355
+      },
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.5366616227442028
+      },
+      {
+       "spec": {
+        "length": 512,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.584533935687186
+      },
+      {
+       "spec": {
+        "length": 512,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.5934810834838593
+      }
+     ]
+    },
+    "12": {
+     "chosen": {
+      "length": 168,
+      "max_depth": 5,
+      "model": "xgboost"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.5304009086203284
+      },
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.5083618739654141
+      },
+      {
+       "spec": {
+        "length": 512,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.519898566903353
+      },
+      {
+       "spec": {
+        "length": 512,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.5538436722051099
+      }
+     ]
+    },
+    "24": {
+     "chosen": {
+      "length": 512,
+      "max_depth": 5,
+      "model": "xgboost"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.5494241212473422
+      },
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.5444291866585229
+      },
+      {
+       "spec": {
+        "length": 512,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.5193888068725807
+      },
+      {
+       "spec": {
+        "length": 512,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.5114109152123915
+      }
+     ]
+    },
+    "3": {
+     "chosen": {
+      "length": 168,
+      "max_depth": 3,
+      "model": "xgboost"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.5124852634806147
+      },
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.5311829167159965
+      },
+      {
+       "spec": {
+        "length": 512,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.520731167279976
+      },
+      {
+       "spec": {
+        "length": 512,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.5920942798878024
+      }
+     ]
+    },
+    "6": {
+     "chosen": {
+      "length": 168,
+      "max_depth": 5,
+      "model": "xgboost"
+     },
+     "rows": [
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.5384433851914011
+      },
+      {
+       "spec": {
+        "length": 168,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.5360301677710014
+      },
+      {
+       "spec": {
+        "length": 512,
+        "max_depth": 3,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.5491027947052363
+      },
+      {
+       "spec": {
+        "length": 512,
+        "max_depth": 5,
+        "model": "xgboost"
+       },
+       "vala_rmse": 0.6177393418132072
+      }
+     ]
+    }
+   }
+  }
+ },
+ "read": "train and val-A only (series cut after val-A)",
+ "registration": "REPAIR_PREREG_REV1.md 3.4, 3.6; DEVIATIONS_REV1.md C13, C14, C16, C26, C27, D5, D6"
+}

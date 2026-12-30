@@ -1,0 +1,55 @@
+{
+  "dataset": "cesnet",
+  "model": "dlinear",
+  "horizon": 6,
+  "chosen": {
+    "input_chunk_length": 168,
+    "n_epochs": 10,
+    "batch_size": 64,
+    "lr": 0.001,
+    "patience": 4,
+    "kernel_size": 25
+  },
+  "val_rmse": 0.47824420406870405,
+  "search_space": [
+    {
+      "kernel_size": 13
+    },
+    {
+      "kernel_size": 25
+    }
+  ],
+  "all_results": [
+    {
+      "candidate": {
+        "input_chunk_length": 168,
+        "n_epochs": 10,
+        "batch_size": 64,
+        "lr": 0.001,
+        "patience": 4,
+        "kernel_size": 13
+      },
+      "val_rmse": 0.48199650844478065,
+      "fit_s": 1.9293514190067071,
+      "predict_s": 0.44555692200083286,
+      "n_params": 2028,
+      "status": "ok"
+    },
+    {
+      "candidate": {
+        "input_chunk_length": 168,
+        "n_epochs": 10,
+        "batch_size": 64,
+        "lr": 0.001,
+        "patience": 4,
+        "kernel_size": 25
+      },
+      "val_rmse": 0.47824420406870405,
+      "fit_s": 2.1521999659889843,
+      "predict_s": 0.5259247909998521,
+      "n_params": 2028,
+      "status": "ok"
+    }
+  ],
+  "elapsed_seconds": 5.053503884002566
+}

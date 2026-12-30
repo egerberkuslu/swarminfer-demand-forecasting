@@ -1,0 +1,4987 @@
+{
+ "choices": {
+  "sg_mlarge_100": {
+   "1": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.44488109202710857
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.5325284430133216
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.8604656671924564
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.9561752927567944
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.5901038487297182
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.6531221072196727
+     }
+    ]
+   }
+  },
+  "sg_mlarge_120": {
+   "1": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.05868966067523124
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.05866577997824898
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.1596075658101985
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.15790044777525838
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.09626455118397895
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.09593194274981029
+     }
+    ]
+   }
+  },
+  "sg_mlarge_142": {
+   "1": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.07231237166322947
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.07265030931113792
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.2581323921972782
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.11054120621394148
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.14179527741444728
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.10405267822319104
+     }
+    ]
+   }
+  },
+  "sg_mlarge_143": {
+   "1": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.359838112847569
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.4730152110783552
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.4708869162383202
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.4551916954355233
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.9291906364844544
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.9808756824852118
+     }
+    ]
+   }
+  },
+  "sg_mlarge_148": {
+   "1": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.5818461092485109
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.5858133974463754
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.7267102281489586
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.7190273375019989
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.969837217790304
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.9722298983988367
+     }
+    ]
+   }
+  },
+  "sg_mlarge_15": {
+   "1": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.4782573168694902
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.4978611525916989
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.1239851199372644
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.7522851844905734
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.7319591126375212
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.7116615860395513
+     }
+    ]
+   }
+  },
+  "sg_mlarge_156": {
+   "1": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.6183828922894495
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.7293447490678627
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.0863128178485182
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.0045323983118357
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.7704422900717139
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.9650458334707693
+     }
+    ]
+   }
+  },
+  "sg_mlarge_20": {
+   "1": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 3.3789531114391504
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 3.464137542541987
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 3.4569983225346013
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 3.515652249545088
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 3.275875834923374
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 3.329992710003103
+     }
+    ]
+   }
+  },
+  "sg_mlarge_21": {
+   "1": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.45662171706799365
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.49252004647533093
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.09403476003936
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.0746317139684791
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.8562823693457914
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.8976848980076213
+     }
+    ]
+   }
+  },
+  "sg_mlarge_34": {
+   "1": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.6118158587336388
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.6435996673370046
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 2.154392795543121
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 2.137318533693939
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.253907079550256
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.264862918070702
+     }
+    ]
+   }
+  },
+  "sg_mlarge_48": {
+   "1": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.490668432643181
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.45839762287728836
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.9982286890906528
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.47890597552548947
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.6135185489551533
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.451460361405063
+     }
+    ]
+   }
+  },
+  "sg_mlarge_56": {
+   "1": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.3411420396514597
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.297413068596833
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.212381428422412
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.4007567788129727
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.6375247030685216
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.3454135246032826
+     }
+    ]
+   }
+  },
+  "sg_mlarge_66": {
+   "1": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.3936412640291048
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.3855054979517657
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.0106370317294704
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.0094847101437785
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.6077258992651052
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.6028024194515147
+     }
+    ]
+   }
+  },
+  "sg_mlarge_78": {
+   "1": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.07904053985516214
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.07509030488917204
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.1799997562465351
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.1888936435893556
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.1484918905570155
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.14542574837831543
+     }
+    ]
+   }
+  },
+  "sg_mlarge_89": {
+   "1": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.5010299260968841
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.5471445587835962
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.2682215603423492
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.0498141832391763
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.8850616777596997
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.8754562416651004
+     }
+    ]
+   }
+  },
+  "sg_mlarge_91": {
+   "1": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.03736229936373862
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.037140693460331636
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.07239026116317158
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.09009855042491717
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.051699788791789374
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.05565833476422771
+     }
+    ]
+   }
+  },
+  "sg_mlarge_95": {
+   "1": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.825317731667368
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.885210071893399
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.887060004323914
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.0534289571069837
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.8320336905111192
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.9820289858512637
+     }
+    ]
+   }
+  },
+  "sg_mmid_101": {
+   "1": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.6252334804797968
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.6353667108399617
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.9801175029457673
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.9661765539745933
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.750831826966212
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.7340909638805514
+     }
+    ]
+   }
+  },
+  "sg_mmid_11": {
+   "1": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.5499463999899628
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.579130077024057
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.030218886765424
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.74369802530565
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.6676434289361423
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.6737742325632572
+     }
+    ]
+   }
+  },
+  "sg_mmid_14": {
+   "1": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.8705165969322356
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.8677627519988846
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.1835873013258127
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.1901628623233522
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.9555199316591292
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.9336276149330457
+     }
+    ]
+   }
+  },
+  "sg_mmid_18": {
+   "1": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 7.084374336043179
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 7.077199118497117
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 14.930848342448739
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 14.831221246043452
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 11.180240670534614
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 11.170051880117981
+     }
+    ]
+   }
+  },
+  "sg_mmid_2": {
+   "1": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.26708099581351513
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.2884380086181811
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.6710023245286502
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.48128177489876
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.44477301485256593
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.43581685221742067
+     }
+    ]
+   }
+  },
+  "sg_mmid_23": {
+   "1": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.0099090946503964
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.0098328047977787
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.2917853659402274
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.2898165113592501
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.0644788706992414
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.0624708416679975
+     }
+    ]
+   }
+  },
+  "sg_mmid_30": {
+   "1": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.24379454343011436
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.2987143360409071
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.5312927415071598
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.5767742380993935
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.3104668361415586
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.44033575092172467
+     }
+    ]
+   }
+  },
+  "sg_mmid_31": {
+   "1": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.09593542185528231
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.09821610035993242
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.2622962973235151
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.23654438855024504
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.14101541149586236
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.13901611180268356
+     }
+    ]
+   }
+  },
+  "sg_mmid_36": {
+   "1": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.9136695958971675
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.9267017941207099
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.3977241915712626
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.3994154704997979
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.1339911525228543
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.1476876411135597
+     }
+    ]
+   }
+  },
+  "sg_mmid_40": {
+   "1": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.47227711686312385
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.5066346692409152
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.0046991547331034
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.099336831519344
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.6174821604169531
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.7261614447253848
+     }
+    ]
+   }
+  },
+  "sg_mmid_41": {
+   "1": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.7671594161518521
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.7617198421359324
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.5231518695308117
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.5131574845721922
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.0660138667778771
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.0588578093752612
+     }
+    ]
+   }
+  },
+  "sg_mmid_43": {
+   "1": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.3988137532358671
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.3993525856945528
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.2664343346764813
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.7948756749369414
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.7662052728708019
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.6370798029735767
+     }
+    ]
+   }
+  },
+  "sg_mmid_48": {
+   "1": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.6697958991100775
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.6960288354437802
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.0970600533036918
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.1090254650944593
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.7834432795834407
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.8363022762141128
+     }
+    ]
+   }
+  },
+  "sg_mmid_5": {
+   "1": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.3416366106597968
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.3904783006441965
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.2614846641382127
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.1178564165405618
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.6159572679193154
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.6336059864355021
+     }
+    ]
+   }
+  },
+  "sg_mmid_51": {
+   "1": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.48177788179389985
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.5395834143384626
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.9939284827578759
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.8071747433180058
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.6473003666281374
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.7586914141821172
+     }
+    ]
+   }
+  },
+  "sg_mmid_54": {
+   "1": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.42491915967729044
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.42378777692406977
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.6008253652615932
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.6098710575703392
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.5257118074862354
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.5318344504784779
+     }
+    ]
+   }
+  },
+  "sg_mmid_55": {
+   "1": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.4133235912574553
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.43343893551470886
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.3008431624951535
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.8616860818895465
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.8666822541478035
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.7635195406314439
+     }
+    ]
+   }
+  },
+  "sg_mmid_58": {
+   "1": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.5213725683243966
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.5212443548944431
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.9374118517847834
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.9462514531288098
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.6397405525115841
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.6475020400341431
+     }
+    ]
+   }
+  },
+  "sg_mmid_60": {
+   "1": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.3410081059202279
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.35100630118292137
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.7113878120753516
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.7067475504127726
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.41837126030536853
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.4180836784504006
+     }
+    ]
+   }
+  },
+  "sg_mmid_66": {
+   "1": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.30877655198000964
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.3451538444288398
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.0585048668186776
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.5536889135484667
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.4595198060057706
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.4670864043705918
+     }
+    ]
+   }
+  },
+  "sg_mmid_7": {
+   "1": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.924659445323218
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.8077134255050211
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.6430037150994437
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.510636423701754
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.1988983373820647
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.1142506227261444
+     }
+    ]
+   }
+  },
+  "sg_mmid_71": {
+   "1": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.4669285357592434
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.4686677071654005
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.8869281192690067
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.8560232958336224
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.4113339282238001
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.40125474964734
+     }
+    ]
+   }
+  },
+  "sg_mmid_72": {
+   "1": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.3048386978499955
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.3573922039426793
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.7670171106155523
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.563033408229868
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.6076758749912698
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.5940037927373056
+     }
+    ]
+   }
+  },
+  "sg_mmid_73": {
+   "1": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.24612876769608838
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.24574055739856748
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.45583199500573307
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.4480591266005125
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.30508905853038776
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.3039347811738919
+     }
+    ]
+   }
+  },
+  "sg_mmid_84": {
+   "1": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.368416216863189
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.3687457650302506
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 2.5192166294657246
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 2.4826818876214665
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.5538361575953827
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.5480928855145657
+     }
+    ]
+   }
+  },
+  "sg_mmid_87": {
+   "1": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.6455840667238155
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.641498346443392
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.1705351404828461
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.167140415498307
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.9321796562799283
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.9292909639856393
+     }
+    ]
+   }
+  },
+  "sg_mmid_92": {
+   "1": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.48307955152789367
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.4946363101734027
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.1617632740358415
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.7350335022686523
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.4755460024557887
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.36016487975143097
+     }
+    ]
+   }
+  },
+  "sg_mmid_93": {
+   "1": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.5381462513106066
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.5485545040321848
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.0184338344784123
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.0202616174420882
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.6771466629592554
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.692386043961607
+     }
+    ]
+   }
+  },
+  "sg_mmid_95": {
+   "1": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.5949698132620582
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.6003769880744322
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.081379095037424
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.0790044621442727
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.7147436126496483
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.7593444197167276
+     }
+    ]
+   }
+  },
+  "sg_mmid_99": {
+   "1": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.638670448909062
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.6368138477995988
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.6638142890529001
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.6668875584667341
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.6424828193106611
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.6418790538774117
+     }
+    ]
+   }
+  },
+  "sg_msmall_11": {
+   "1": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.3528452278932712
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.3254157953695864
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 2.0557070313915538
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 2.012680541124844
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.7481648897533828
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.6868266268680385
+     }
+    ]
+   }
+  },
+  "sg_msmall_12": {
+   "1": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 2.226548336140765
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 2.246541812252099
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 4.0843729516986595
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 3.9541902584222517
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 3.5152548059767135
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 3.451701860339136
+     }
+    ]
+   }
+  },
+  "sg_msmall_14": {
+   "1": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.5536047422913034
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.5497993764314942
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.8105668925795657
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.8216349045919318
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.6455564220876432
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.6590484002625864
+     }
+    ]
+   }
+  },
+  "sg_msmall_18": {
+   "1": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.16890670061724844
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.16721245757667347
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.3898499661256121
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.4041903524331498
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.25883210095344844
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.2614860322250232
+     }
+    ]
+   }
+  },
+  "sg_msmall_26": {
+   "1": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.1208833200094638
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.06654137586019898
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.9290139247990187
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.2010951385118673
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.3888193301371035
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.12472548857233784
+     }
+    ]
+   }
+  },
+  "sg_msmall_31": {
+   "1": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.553665555790718
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.5298051034371947
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.8891120698519912
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.6037836508611215
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.6523180014407642
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.5665019364884581
+     }
+    ]
+   }
+  },
+  "sg_msmall_35": {
+   "1": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.6313163187241052
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.6358626253056838
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 2.001425889943818
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.9561639058238585
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.175457683384795
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.1717077680488435
+     }
+    ]
+   }
+  },
+  "sg_msmall_36": {
+   "1": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.852932770466743
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.8932400797582658
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.4772014579947463
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.3399166434683405
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.2807826977337045
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.2270971546050518
+     }
+    ]
+   }
+  },
+  "sg_msmall_38": {
+   "1": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.778315175320731
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.7787552966674385
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 2.104381078547332
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 2.108889496499378
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 2.048316527931816
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 2.060198545373869
+     }
+    ]
+   }
+  },
+  "sg_msmall_39": {
+   "1": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.16260809365161102
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.15756115464656376
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.4304557194295081
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.21229485129641695
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.2286162852133744
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.18961745070412853
+     }
+    ]
+   }
+  },
+  "sg_msmall_41": {
+   "1": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.055231859449083674
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.06221611473009717
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.2960023449015298
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.23954566707076116
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.13506542407838015
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.1298960219196102
+     }
+    ]
+   }
+  },
+  "sg_msmall_5": {
+   "1": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.1737861996071313
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.1549756822394043
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.9094047763434657
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.21242931869149215
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.3427539302098873
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.1903941199974187
+     }
+    ]
+   }
+  },
+  "sg_msmall_8": {
+   "1": {
+    "chosen": {
+     "length": 168,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.6846072438060861
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.696190142261088
+     }
+    ]
+   },
+   "24": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 1.2795332318339612
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.838355883466046
+     }
+    ]
+   },
+   "6": {
+    "chosen": {
+     "length": 512,
+     "model": "theta",
+     "period": 144
+    },
+    "rows": [
+     {
+      "name": "theta-L168",
+      "spec": {
+       "length": 168,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.9332284783263917
+     },
+     {
+      "name": "theta-L512",
+      "spec": {
+       "length": 512,
+       "model": "theta",
+       "period": 144
+      },
+      "vala_rmse": 0.8046459608808573
+     }
+    ]
+   }
+  }
+ },
+ "read": "train and val-A of the pool series (series cut after val-B); windows at stride 3, 512 past points",
+ "registration": "REPAIR_PREREG_REV1.md 3.6 (E2), 3.3 and DEVIATIONS C13 (Theta lookback); stage C1 valb",
+ "rule": "Theta lookback 168 or 512 by val-A RMSE per series and horizon, ties to 168"
+}

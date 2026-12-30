@@ -1,0 +1,505 @@
+{
+ "n_series": 72,
+ "sources_checked": 61,
+ "source_files_sha256": {
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_fm/pool_afm_manifest.json": "3c94a6bc08c82239978c800dc1f1a28f8c0a5aed350a15fbb74d06c42e4e0270",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_fm10/pool_afm10_manifest.json": "ff3cb1983f5d7f9bf85ddaee161e6ea6ede0133e40b55559200a72802d8e58e7",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_fm4/pool_afm4_manifest.json": "1a1c2f0217619c9f2f8b9340f3565ad1e03b32eef4d784eea340e9fedfcf8974",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_fm5/pool_afm5_manifest.json": "2c749aed8d586e64d710589106b7673df104df0eebb4a129bf6613ba458dbb82",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_fm6/pool_afm6_manifest.json": "e690c3885a1231a3c68aeb0817f1f86f48113ec98cceb9d9d789157e5477e272",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_fm7/pool_afm7_manifest.json": "152426679dac72d88675df02267f6ff9e39c04d3a6f3cda7e0719cdbda787f2e",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_fm8/pool_afm8_manifest.json": "7fb05795879a245063ad0665e430b427c1b59f13f74538df70d544d50fca9100",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_fm9/pool_afm9_manifest.json": "0dfd7d7aa6d9a546c1aad3f0395f5ffb3d802581300ec85ce50e11e571b05f6b",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_q1/pool_aq1.json": "a2f7c45ac4c19211011ec72a64b680783958930447de55eb9335993c01a6d3a9",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_q1/pool_aq1_manifest.json": "1f7cb9f6df138d464c71880c3882abf38ff8cfcb52f2257695346194e4763d5c",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_q1/pool_pilot.json": "0c69bfd0625bc3d83b4c30addb0b5cb8d53c4c61c6682c74602e8daca90f363d",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_sota/pool_asota_manifest.json": "1c3737668343ca55872c4bc82cc50e931d17769d4e653bf5c87ccc82e8ecae20",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/lift/pool_lift_counts.json": "c73d8e831fa93979e2f3555a4b366d1a82075e283f5a0b7e1779c72ef688ae33",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/lift/pool_lift_ids.json": "cfac32ef4a5aeddffeb46acedc54d590b8c22fe28888c53a98202e1d9f46cb67",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/lift_repair/pool_repair_ids.json": "3b05b0fee91483da0461f550e5b7567ca6c661877c0be565ac43589c65b3e22a",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-11-01/paper_a/eqfm2/pool_eqfm2.json": "681c06a23bdedcc0d95517bcbc29b369f14ac068983e08e461b036dc6dc43e43",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-11-01/paper_a/eqfm2/pool_eqfm2_counts.json": "5a282153cf92e80026709a82222c9a5b7038846acaa02a6fd8a430f43e8e8110",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-11-01/paper_a/eqfm2/pool_eqfm2_manifest.json": "a996f27873bb00e4268ba2f40851696d63c4828052c63c1971ce155ab327ba79",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-11-01/paper_a/eqfm2/pool_eqfm2_r.json": "f5fa0deafff0613448f41be0c1bcf5c6ef330d38f2901c3b1ddf4b5cd448fb20",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-11-01/paper_a/eqfm2/pool_eqfm2_r_manifest.json": "bd0e263e0164002f04916751784ef7962e56ad1c81c814ab7443ad3962ff9a82",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/fresh_cells/partition_F.json": "f39e8c16789e733bcb85dc1c3b1e16586ceed6f936529f050a2a6f8e80646df6",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/fresh_cells/pool4_manifest.json": "7988ca52a7c3639558168b3aa1df22c5ad6fcb457761c2f036814aaf4d1aa2e8",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/fresh_cells/pool5_manifest.json": "80dbdaf63c9867a8da89ca34c875b0777632548a7f61a72fd51997a16828cede",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/fresh_cells/pool_manifest.json": "f938864f0c688c16803aa87bda69f4f3a22eddb5a08e41765be811fc29aaa03b",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/fresh_cells/reserved_series.json": "8853fa06622f5ba9365f6d377b49747d5f4c76fba4dbd1fce1c9c30cd28da3e6",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round10/pool10_manifest.json": "dae9794889107f5489999feac7a2d84a5ee342e70a41b49075739139c8ef7225",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round10/reserved_round10.json": "b65585eecfbdcd6778686c2eeef468dcf12bc9dbd5fcbe171b57fef351705797",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round11/pool11_manifest.json": "a223d2a130eb221f0610de7b527e09449b576d98a5d8a32b4fcd7277c365e495",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round11/reserved_round11.json": "864864e2e9149e4f438beeb94157a0d9697071ac2420acc0986e9b27acd6d556",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round12/pool12_manifest.json": "a761330fb9435341643bee80628f20c5e7a78388365f13e1b5b6d4b29b9d4153",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round12/reserved_round12.json": "e03cfd68ea1432c31c4168b46131c892d06edf3dd5d110dc609e03830f9354e2",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round13/pool13_manifest.json": "dab7b8b3c3cb906d12409fde1fa82a1d9bbcbc7cba39b172c13aeedcc223b668",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round13/reserved_round13.json": "8acc6f9bb3fde1cf8ab9954184351886da063a4974dd0e1e607aad9ad65d78d6",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round6/pool6_manifest.json": "46757dcba4b7e748972f3adc5b22840436cb721e64ecb1c262e6763f3ac1db86",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round6/reserved_round6_M.json": "11d6a77079252b5cf7bb4a6f821afbeb43ca7ce60fc6e070db4f45e65d19a314",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round7/pool7_manifest.json": "f89b0ef26fa86759f41e7bf51b70392a741ab5ecb37201cac6a69323ed4d05d0",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round7/reserved_round7.json": "ec415961f1248df2b445815be9d80621497bf2f36b4c6840517603795ce34857",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round8/pool8_manifest.json": "4c6171f934162882641e9c15de88d840dd3dbe84d698e3112f30b718ebc32141",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round8/reserved_round8.json": "c1580889ba62cf47d136b783e0d891f1de3a0aef9ae3cd4e04019849557e2203",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round9/pool9_manifest.json": "d244fea430fb3e8e0c58b461acd46bc30ed935470715f0d003a614144e4ea35f",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round9/reserved_round9.json": "29d475de527f06d2559ec6600cf61ddd627d9ded1810c51f282a5265bfce2809",
+  "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_a/contract/POOL_EQFM2_IDS.json": "4e34c4fd3ee772fd13caf04f097c268aace7d58b79c11389bf99b4a2c926a1ee",
+  "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_a/contract/POOL_ESOTA_IDS.json": "63d434fabce027397c8e55b9234b9746ad1710e9403ef2a73766e0e4a8bed315",
+  "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_a/contract/POOL_LIFT_IDS.json": "cfac32ef4a5aeddffeb46acedc54d590b8c22fe28888c53a98202e1d9f46cb67",
+  "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_a/contract/POOL_LIFT_R1_IDS.json": "3b05b0fee91483da0461f550e5b7567ca6c661877c0be565ac43589c65b3e22a",
+  "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/contract/POOL_FG6_IDS.json": "bf058576324bc0cf70efd73aba93a0f55ea254ed018270fa7f797d18c06effda",
+  "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/contract/POOL_FGSOTA_IDS.json": "99e4f2efaf9bd6f9c83e4433b6931d0936bb872bae24d89254685066d3354ecc",
+  "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair15/pool_f15.json": "9ad905976eafce71200d771af6013acdcbe69195d8fe44936d01c56e155250c6",
+  "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair19/pool_f19.json": "1e8314da279548d1770ca4e5a375276f73070fa10f3733b59933a94b06e7cf0d",
+  "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair19/used_ids_r19.json": "d0cf87e6f2c1ab07fbe012bce91dc93ed6d36b8ef44982ad95e622c2b37ebdb0",
+  "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair19/used_ids_r19_build.json": "7838eb683435f98d8efaf16fb667849b9698afe800ed9a6379072fdf59d5c9df",
+  "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair22/pool_f22.json": "b434c832e10cf7e33544c94d69d7815f35ab9661a5bf84764dbf027bb09f1250",
+  "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair22/used_ids_r22_build.json": "b94fc1fc28688233fb282fda849b1820a21443c1d1baab0e1f9f9a60d28f009a",
+  "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair23/pool_f23.json": "07b33caf44133dfcab0d1bf786982376ee8109e6b3fbe57d16009ba39365c47f",
+  "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair23/used_ids_r23_build.json": "0bd9e36c9d5ac0c01065e919f478a51d7fdf2d65891a76c8ce1340037d126520",
+  "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair7/pool_f7.json": "1cfd3b63e56354966400647558c0234cce07bbde0fd6b13c2ca9c171b0c824dd",
+  "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair7/reserved_round7_F.json": "35ea18be97af065c113e42505ab3359e7c47ba879136466c7bf1eafe6b1e399a",
+  "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair8/pool_f8.json": "39059bb2a6a0179573c563ee8a8319e5e15b4071442873edee68d9a29d451a09",
+  "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_g/g2/pooled.json": "67c29e3ab8c2d96dd8b94dcbce491c61ddf2790c29b32ac69eb6b8b1a9e898d7"
+ },
+ "text_search_tops": [
+  "/home/ege/Desktop/zaman-serisi-yayin",
+  "/home/ege/Desktop/doktora-tez-denemeler",
+  "/home/ege/papers"
+ ],
+ "per_id": {
+  "10765": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "34631": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "143621": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "74549": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "63061": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "212957": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "708203": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "226871": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "665462": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "686965": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "428035": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "145434": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "504524": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "218081": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "223050": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "224205": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "18704": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "590660": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "504238": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "572558": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "135117": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "294658": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "283805": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "230504": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "313536": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "170585": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "71729": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "329294": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "148591": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "491514": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "247430": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "632990": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "141176": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "251418": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "7561": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "26692": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "131587": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "423285": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "307016": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "314121": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "282513": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "654644": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "749697": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "112756": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "300972": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "300485": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "7551": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "189264": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "19326": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "151908": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "539225": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "357536": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "5285": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "154861": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "53717": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "543675": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "150256": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "150673": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "297172": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "39975": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "391660": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "24980": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "202296": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "192181": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "16119": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "44827": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "50306": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "180605": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "79470": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "239074": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "79794": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  },
+  "204008": {
+   "in_use_union": false,
+   "sources_marking_it": [],
+   "name_walk_path": null,
+   "text_files_naming_it": []
+  }
+ },
+ "clean": true
+}

@@ -6,12 +6,13 @@ provenance for the manuscript
 > **Cross-Domain Hybrid Forecasting with Closed-Form Mixture Recovery for Networked AI Workloads**
 > Ege Erberk Uslu (ORCID 0000-0001-9119-8574), Orhan Dağdeviren (ORCID 0000-0001-8789-5086)
 > Department of Computer Engineering, Ege University, İzmir, Türkiye
-> Submitted to *PeerJ Computer Science*.
+> Manuscript not yet published.
 
-**Code repository:** <https://github.com/egerberkuslu/cross-domain-hybrid-forecasting-closed-form-mixture-recovery>
+**Code repository:** <https://github.com/egerberkuslu/swarminfer-demand-forecasting>
 **Large artifacts (checkpoints, predictions, metrics):** release v1.0.0 on the same repository's Releases page.  
-**Corrected analysis (v2):** see [`v2/README.md`](v2/README.md) and release v2.0.0; v1.0.0 is the submitted version.  
-**Pre-registered repair rounds 1 to 7 (v2.1.0):** see [`v2/experiments/repair_2026-10-12/README.md`](v2/experiments/repair_2026-10-12/README.md), the reproduction section below and [`CHANGELOG.md`](CHANGELOG.md).
+**Corrected analysis (v2):** see [`v2/README.md`](v2/README.md) and release v2.0.0; v1.0.0 is the first version.  
+**Pre-registered repair rounds 1 to 7 (v2.1.0):** see [`v2/experiments/repair_2026-10-12/README.md`](v2/experiments/repair_2026-10-12/README.md), the reproduction section below and [`CHANGELOG.md`](CHANGELOG.md).  
+**Registered confirmation and serving rounds (v2.2.0):** see [`v2/experiments/revision_2026-12-07/README.md`](v2/experiments/revision_2026-12-07/README.md). These rounds carry the registered decisions of the current manuscript.
 
 ## Description
 
@@ -123,8 +124,8 @@ environment that produced every number in the manuscript, verified
 ### Install
 
 ```bash
-git clone https://github.com/egerberkuslu/cross-domain-hybrid-forecasting-closed-form-mixture-recovery.git
-cd cross-domain-hybrid-forecasting-closed-form-mixture-recovery
+git clone https://github.com/egerberkuslu/swarminfer-demand-forecasting.git
+cd swarminfer-demand-forecasting
 
 python3 -m venv .venv && source .venv/bin/activate
 pip install --upgrade pip
@@ -345,8 +346,8 @@ code, please cite the paper:
   title   = {Cross-Domain Hybrid Forecasting with Closed-Form Mixture
              Recovery for Networked {AI} Workloads},
   year    = {2026},
-  note    = {Submitted to PeerJ Computer Science},
-  url     = {https://github.com/egerberkuslu/cross-domain-hybrid-forecasting-closed-form-mixture-recovery}
+  note    = {Manuscript not yet published},
+  url     = {https://github.com/egerberkuslu/swarminfer-demand-forecasting}
 }
 ```
 

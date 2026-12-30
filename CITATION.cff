@@ -11,7 +11,7 @@ authors:
     given-names: Orhan
     orcid: "https://orcid.org/0000-0001-8789-5086"
     affiliation: "Department of Computer Engineering, Ege University, İzmir, Türkiye"
-repository-code: "https://github.com/egerberkuslu/cross-domain-hybrid-forecasting-closed-form-mixture-recovery"
+repository-code: "https://github.com/egerberkuslu/swarminfer-demand-forecasting"
 license: MIT
 preferred-citation:
   type: article
@@ -24,4 +24,4 @@ preferred-citation:
       given-names: Orhan
       orcid: "https://orcid.org/0000-0001-8789-5086"
   year: 2026
-  notes: "Submitted to PeerJ Computer Science"
+  notes: "Manuscript not yet published"

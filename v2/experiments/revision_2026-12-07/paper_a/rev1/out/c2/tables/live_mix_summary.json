@@ -1,0 +1,33 @@
+{
+ "cells_live_above_chosen": 25,
+ "cells_live_above_equal": 22,
+ "mean_over_cells": {
+  "B_m3_chosen": 2.7200637873414837,
+  "B_m3_equal": 3.930505240942835,
+  "B_m3_fixed": 3.2073229647733887,
+  "B_m3_live": 3.972680772697209,
+  "B_m4_fixed": 1.2916617696163801,
+  "B_m4_live": 0.9807525187834604,
+  "G_better": -0.44998181632204604,
+  "G_chosen": 1.2256067474950223,
+  "G_chosen_w200": 1.298108009580783,
+  "G_equal": 0.0795100213766318,
+  "G_equal_w200": 0.1525441715801919,
+  "G_m4": -3.0331245262587365,
+  "G_m4_w200": -2.5194374182641726
+ },
+ "members_m3": [
+  "chronos_bolt",
+  "chronos2_zs",
+  "tirex_zs"
+ ],
+ "missing": [],
+ "n_cells": 45,
+ "registration": "DEVIATIONS_REV1.md A1 (exploratory); C44",
+ "stage": "c2",
+ "windows": [
+  60,
+  200
+ ],
+ "worst_cell_G_better": -6.02190109969926
+}

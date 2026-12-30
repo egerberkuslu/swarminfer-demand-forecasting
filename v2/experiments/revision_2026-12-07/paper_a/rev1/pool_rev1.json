@@ -1,0 +1,1246 @@
+{
+ "registration": "REPAIR_PREREG_REV1.md section 5.1; DEVIATIONS_REV1.md D2, C11",
+ "salt": "REV1-2026-12-07",
+ "caps": [
+  20,
+  6
+ ],
+ "fallback_used": true,
+ "caps_raised_under_5_8": true,
+ "counts_per_rule": [
+  {
+   "rule": "admissible (round-10 cache)",
+   "pass": 12829
+  },
+  {
+   "rule": "in no use list",
+   "pass": 4743
+  },
+  {
+   "rule": "with a relationship record (institution, subnet)",
+   "pass": 4743
+  },
+  {
+   "rule": "missing share <= 0.05 and zero share <= 0.05 (train + val-A)",
+   "pass": 4686
+  },
+  {
+   "rule": "median of train > 0",
+   "pass": 4686
+  },
+  {
+   "rule": ">= 690 test windows at h = 6 (3.2, 3.3; time stamps and missingness only)",
+   "pass": 4568
+  },
+  {
+   "rule": "near-copy screen: parent institution r < 0.95",
+   "pass": 4568
+  },
+  {
+   "rule": "near-copy screen: every reserved series r < 0.95",
+   "pass": 4520
+  },
+  {
+   "rule": "near-copy screen: every already accepted series r < 0.95",
+   "pass": 4518
+  },
+  {
+   "rule": "institution cap 20",
+   "pass": 3377
+  },
+  {
+   "rule": "subnet cap 6",
+   "pass": 92
+  }
+ ],
+ "selected": [
+  {
+   "id": 10765,
+   "institution": 49,
+   "subnet": 202
+  },
+  {
+   "id": 34631,
+   "institution": 1,
+   "subnet": 17
+  },
+  {
+   "id": 143621,
+   "institution": 48,
+   "subnet": 200
+  },
+  {
+   "id": 74549,
+   "institution": 48,
+   "subnet": 200
+  },
+  {
+   "id": 63061,
+   "institution": 49,
+   "subnet": 202
+  },
+  {
+   "id": 212957,
+   "institution": 56,
+   "subnet": 241
+  },
+  {
+   "id": 708203,
+   "institution": 56,
+   "subnet": 241
+  },
+  {
+   "id": 226871,
+   "institution": 57,
+   "subnet": 242
+  },
+  {
+   "id": 665462,
+   "institution": 2,
+   "subnet": 106
+  },
+  {
+   "id": 686965,
+   "institution": 2,
+   "subnet": 106
+  },
+  {
+   "id": 428035,
+   "institution": 49,
+   "subnet": 202
+  },
+  {
+   "id": 145434,
+   "institution": 48,
+   "subnet": 200
+  },
+  {
+   "id": 504524,
+   "institution": 57,
+   "subnet": 242
+  },
+  {
+   "id": 218081,
+   "institution": 2,
+   "subnet": 70
+  },
+  {
+   "id": 223050,
+   "institution": 48,
+   "subnet": 200
+  },
+  {
+   "id": 224205,
+   "institution": 48,
+   "subnet": 200
+  },
+  {
+   "id": 744691,
+   "institution": 48,
+   "subnet": 200
+  },
+  {
+   "id": 18704,
+   "institution": 1,
+   "subnet": 17
+  },
+  {
+   "id": 590660,
+   "institution": 49,
+   "subnet": 202
+  },
+  {
+   "id": 504238,
+   "institution": 0,
+   "subnet": 6
+  },
+  {
+   "id": 572558,
+   "institution": 3,
+   "subnet": 126
+  },
+  {
+   "id": 135117,
+   "institution": 1,
+   "subnet": 17
+  },
+  {
+   "id": 294658,
+   "institution": 49,
+   "subnet": 202
+  },
+  {
+   "id": 283805,
+   "institution": 1,
+   "subnet": 17
+  },
+  {
+   "id": 230504,
+   "institution": 1,
+   "subnet": 17
+  },
+  {
+   "id": 113948,
+   "institution": 49,
+   "subnet": 202
+  },
+  {
+   "id": 313536,
+   "institution": 2,
+   "subnet": 107
+  },
+  {
+   "id": 8794,
+   "institution": 1,
+   "subnet": 17
+  },
+  {
+   "id": 170585,
+   "institution": 2,
+   "subnet": 58
+  },
+  {
+   "id": 71729,
+   "institution": 49,
+   "subnet": 203
+  },
+  {
+   "id": 329294,
+   "institution": 2,
+   "subnet": 70
+  },
+  {
+   "id": 148591,
+   "institution": 2,
+   "subnet": 54
+  },
+  {
+   "id": 491514,
+   "institution": 2,
+   "subnet": 70
+  },
+  {
+   "id": 247430,
+   "institution": 0,
+   "subnet": 6
+  },
+  {
+   "id": 632990,
+   "institution": 2,
+   "subnet": 70
+  },
+  {
+   "id": 141176,
+   "institution": 2,
+   "subnet": 70
+  },
+  {
+   "id": 251418,
+   "institution": 3,
+   "subnet": 126
+  },
+  {
+   "id": 7561,
+   "institution": 0,
+   "subnet": 6
+  },
+  {
+   "id": 26692,
+   "institution": 0,
+   "subnet": 0
+  },
+  {
+   "id": 131587,
+   "institution": 2,
+   "subnet": 107
+  },
+  {
+   "id": 423285,
+   "institution": 57,
+   "subnet": 242
+  },
+  {
+   "id": 247375,
+   "institution": 2,
+   "subnet": 70
+  },
+  {
+   "id": 307016,
+   "institution": 2,
+   "subnet": 106
+  },
+  {
+   "id": 314121,
+   "institution": 57,
+   "subnet": 242
+  },
+  {
+   "id": 282513,
+   "institution": 57,
+   "subnet": 242
+  },
+  {
+   "id": 654644,
+   "institution": 2,
+   "subnet": 30
+  },
+  {
+   "id": 749697,
+   "institution": 2,
+   "subnet": 117
+  },
+  {
+   "id": 112756,
+   "institution": 0,
+   "subnet": 6
+  },
+  {
+   "id": 300972,
+   "institution": 2,
+   "subnet": 36
+  },
+  {
+   "id": 349005,
+   "institution": 2,
+   "subnet": 120
+  },
+  {
+   "id": 300485,
+   "institution": 0,
+   "subnet": 6
+  },
+  {
+   "id": 646226,
+   "institution": 57,
+   "subnet": 242
+  },
+  {
+   "id": 7551,
+   "institution": 3,
+   "subnet": 126
+  },
+  {
+   "id": 724495,
+   "institution": 0,
+   "subnet": 6
+  },
+  {
+   "id": 320342,
+   "institution": 2,
+   "subnet": 25
+  },
+  {
+   "id": 36142,
+   "institution": 2,
+   "subnet": 107
+  },
+  {
+   "id": 189264,
+   "institution": 3,
+   "subnet": 126
+  },
+  {
+   "id": 21932,
+   "institution": 2,
+   "subnet": 107
+  },
+  {
+   "id": 19326,
+   "institution": 3,
+   "subnet": 126
+  },
+  {
+   "id": 420522,
+   "institution": 3,
+   "subnet": 126
+  },
+  {
+   "id": 151908,
+   "institution": 0,
+   "subnet": 0
+  },
+  {
+   "id": 539225,
+   "institution": 56,
+   "subnet": 241
+  },
+  {
+   "id": 357536,
+   "institution": 49,
+   "subnet": 206
+  },
+  {
+   "id": 5285,
+   "institution": 56,
+   "subnet": 241
+  },
+  {
+   "id": 154861,
+   "institution": 49,
+   "subnet": 206
+  },
+  {
+   "id": 53717,
+   "institution": 0,
+   "subnet": 10
+  },
+  {
+   "id": 543675,
+   "institution": 0,
+   "subnet": 0
+  },
+  {
+   "id": 150256,
+   "institution": 56,
+   "subnet": 241
+  },
+  {
+   "id": 150673,
+   "institution": 0,
+   "subnet": 0
+  },
+  {
+   "id": 153011,
+   "institution": 56,
+   "subnet": 241
+  },
+  {
+   "id": 297172,
+   "institution": 0,
+   "subnet": 0
+  },
+  {
+   "id": 39975,
+   "institution": 49,
+   "subnet": 203
+  },
+  {
+   "id": 391660,
+   "institution": 0,
+   "subnet": 13
+  },
+  {
+   "id": 264009,
+   "institution": 0,
+   "subnet": 0
+  },
+  {
+   "id": 24980,
+   "institution": 49,
+   "subnet": 208
+  },
+  {
+   "id": 202296,
+   "institution": 146,
+   "subnet": 377
+  },
+  {
+   "id": 192181,
+   "institution": 49,
+   "subnet": 205
+  },
+  {
+   "id": 16119,
+   "institution": 0,
+   "subnet": 10
+  },
+  {
+   "id": 44827,
+   "institution": 49,
+   "subnet": 206
+  },
+  {
+   "id": 50306,
+   "institution": 0,
+   "subnet": 7
+  },
+  {
+   "id": 180605,
+   "institution": 49,
+   "subnet": 203
+  },
+  {
+   "id": 79470,
+   "institution": 0,
+   "subnet": 10
+  },
+  {
+   "id": 239074,
+   "institution": 49,
+   "subnet": 203
+  },
+  {
+   "id": 79794,
+   "institution": 49,
+   "subnet": 206
+  },
+  {
+   "id": 204008,
+   "institution": 51,
+   "subnet": 214
+  },
+  {
+   "id": 167501,
+   "institution": 49,
+   "subnet": 206
+  },
+  {
+   "id": 20369,
+   "institution": 49,
+   "subnet": 206
+  },
+  {
+   "id": 75127,
+   "institution": 49,
+   "subnet": 203
+  },
+  {
+   "id": 29114,
+   "institution": 49,
+   "subnet": 203
+  },
+  {
+   "id": 12007,
+   "institution": 0,
+   "subnet": 7
+  },
+  {
+   "id": 109963,
+   "institution": 0,
+   "subnet": 15
+  },
+  {
+   "id": 129436,
+   "institution": 0,
+   "subnet": 7
+  }
+ ],
+ "series": [
+  {
+   "id": 10765,
+   "institution": 49,
+   "subnet": 202,
+   "raw_sha256": "67244c8a8476ac83e18a61ba6f4ade2c64a95e9d9397fc26100df2a406997749",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 34631,
+   "institution": 1,
+   "subnet": 17,
+   "raw_sha256": "44adb9780a1658b2f8a23fa3ed5c3e3eb858ebda91d5ff8dbe05aff722dabc6d",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 143621,
+   "institution": 48,
+   "subnet": 200,
+   "raw_sha256": "0a6e332318ea23280bc71dbdeab79db43b3aa1b2ac86863b90b5b22cf01c4279",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 74549,
+   "institution": 48,
+   "subnet": 200,
+   "raw_sha256": "4af69f64a12781a06601c11f7664233642888425ff40f53023143eb0efe421d1",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 63061,
+   "institution": 49,
+   "subnet": 202,
+   "raw_sha256": "29e204e6fb57dad8a9017c9214149a19b45dfeaad8216f51e19f73514ddb1820",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 212957,
+   "institution": 56,
+   "subnet": 241,
+   "raw_sha256": "5815033d0aa9e9e2d5449cb46943f761e2493fcd46ae30510182f690e18f3033",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 708203,
+   "institution": 56,
+   "subnet": 241,
+   "raw_sha256": "8c7415cfebfee159776d9a77a63cb2f63be4327e1c258c4176d42b97ac255add",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 226871,
+   "institution": 57,
+   "subnet": 242,
+   "raw_sha256": "0e46680ee78a2075c6c7b47483c2e7e085d04622eac2e72e4382406a51e1081d",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 665462,
+   "institution": 2,
+   "subnet": 106,
+   "raw_sha256": "e38e663ed5f5af53e3293401b754b6320967be51c8ee8c08ba51cb06f24a5f91",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 686965,
+   "institution": 2,
+   "subnet": 106,
+   "raw_sha256": "969940df36345c27b94670fadc6e24f0a237d06e29653ef91e1bc375b02d1f10",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 428035,
+   "institution": 49,
+   "subnet": 202,
+   "raw_sha256": "2671109165e850bc28c7e7be083e9b7b587e9ef7a6b0bb4c3795c3decbc8b65e",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 145434,
+   "institution": 48,
+   "subnet": 200,
+   "raw_sha256": "5dff82ef17ee4ca706c79ed5bf3d869b7a1ef42fdf534a9f63d4d4d590cb8745",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 504524,
+   "institution": 57,
+   "subnet": 242,
+   "raw_sha256": "6515a0e30acaf192d429731b43947fd9fcb6504d986abc24d26c4a75398c51e1",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 218081,
+   "institution": 2,
+   "subnet": 70,
+   "raw_sha256": "dac3326e77b437160cd84f68e6cdc1ba464aa53d296706907f758f2d4f3bb751",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 223050,
+   "institution": 48,
+   "subnet": 200,
+   "raw_sha256": "cf5996f177ee342ee2b00e084a0cacb785679973c67ab16d3b986d0a4f2760dd",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 224205,
+   "institution": 48,
+   "subnet": 200,
+   "raw_sha256": "00e1635c8967da698a31eb89f77b5fd4323ae4479ae197c52d833e8ac6be1be9",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 744691,
+   "institution": 48,
+   "subnet": 200,
+   "raw_sha256": "fa9a59a687b62ad4f79ee5a54bdd533b0cb6ac01e92e62d638a4587c1e8d7012",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 18704,
+   "institution": 1,
+   "subnet": 17,
+   "raw_sha256": "0d8bb2c54efdaf42cf35e258ddb13d2b83d569e5a59aa91c22f57a9d0ae0f4ab",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 590660,
+   "institution": 49,
+   "subnet": 202,
+   "raw_sha256": "dc9f08f3e1f832c968cdc73d1a0424b49a15cd6613817d10000ec9be84634ccd",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 504238,
+   "institution": 0,
+   "subnet": 6,
+   "raw_sha256": "331b805418ed8ea1bb6c6e95f9d491abab12a4ae54c063563f8deeed92e51d25",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 572558,
+   "institution": 3,
+   "subnet": 126,
+   "raw_sha256": "ed5817a4dd92e32a155292d9933d6c55940beabe27d2f137ce9383e67c47683a",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 135117,
+   "institution": 1,
+   "subnet": 17,
+   "raw_sha256": "6cf1e955ad218897727cfa6abc98086cfb0e84671908c8076f47ac2167a32895",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 294658,
+   "institution": 49,
+   "subnet": 202,
+   "raw_sha256": "31ed2a581cbd1c6cfe50e1955c131a8d2d4dd29308ecbd1094e08a852c9535b9",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 283805,
+   "institution": 1,
+   "subnet": 17,
+   "raw_sha256": "a9f256f197f6b94b9f3313f9495da065fe9062040caedd38a1a34f87f62b2e3d",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 230504,
+   "institution": 1,
+   "subnet": 17,
+   "raw_sha256": "0f17f81b423a9b7d83792727bc23aafc3c52b2fffbd444c63c4bedcb84b6f416",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 113948,
+   "institution": 49,
+   "subnet": 202,
+   "raw_sha256": "f8be49963ace8b4a4df8152763deeace83092050b4976ef7f29daae3038bfa7c",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 313536,
+   "institution": 2,
+   "subnet": 107,
+   "raw_sha256": "ac80958fc1a1a6ba0aa813d87b6afa2bcafcc11136c77f468bdd24f5c03aa672",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 8794,
+   "institution": 1,
+   "subnet": 17,
+   "raw_sha256": "e201ae745a87a670714c4ab9d7bb0fac28ab56f5fa4a283352c323437fc4c532",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 170585,
+   "institution": 2,
+   "subnet": 58,
+   "raw_sha256": "63875ce145f5f1aef643cd877d9b910bc1037c30b7e6de0359d45ffb1afed0a7",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 71729,
+   "institution": 49,
+   "subnet": 203,
+   "raw_sha256": "471fc055fe793ada07cf129a8800bdffba3a1656a670ee0205566eb13fe308c1",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 329294,
+   "institution": 2,
+   "subnet": 70,
+   "raw_sha256": "427a2391de1ef313e67d9487a7b4e39af8cdea62be4527da11f15d67f3cba2e7",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 148591,
+   "institution": 2,
+   "subnet": 54,
+   "raw_sha256": "defd527fc5d1beedb035ea7caca730795af9c2f857e757ff8939b4401345c6f5",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 491514,
+   "institution": 2,
+   "subnet": 70,
+   "raw_sha256": "5c525cb9b58744b2a9a032ce147347eda6bc9a24595fe3b01d0dac0831e7a3e4",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 247430,
+   "institution": 0,
+   "subnet": 6,
+   "raw_sha256": "0e53e692b33412caa1c2d4ae101cb0ff44909cf1a32774649e99cfd22c3292ed",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 632990,
+   "institution": 2,
+   "subnet": 70,
+   "raw_sha256": "b2259cf82f2bed15ab0f790239a14327c26cc6e42a385610613439a9dc0839be",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 141176,
+   "institution": 2,
+   "subnet": 70,
+   "raw_sha256": "efc436b6366455b7c19dbdd5f268e06f6f7a5478d3936e7f35082f9b5adbd67e",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 251418,
+   "institution": 3,
+   "subnet": 126,
+   "raw_sha256": "2aa9de32bd85e77e62f649aa16e3b7c93677bd936a9a9e7a3bd11fe4e73d433a",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 7561,
+   "institution": 0,
+   "subnet": 6,
+   "raw_sha256": "8f3a603ca91b82d1f9a11ad3c691e4d81c29482eb6ba821082056776cb1f5838",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 26692,
+   "institution": 0,
+   "subnet": 0,
+   "raw_sha256": "37f26d056ed1c6c5cd4aed8bf609b9627d3ea0f04c234d97560fe3ea837b4e08",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 131587,
+   "institution": 2,
+   "subnet": 107,
+   "raw_sha256": "142b4af533df70486788964be99a5ca3f8c646317e585d8ad6f5b0a65211abb6",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 423285,
+   "institution": 57,
+   "subnet": 242,
+   "raw_sha256": "0e00c6aad22013c4d063724c27958087acb348806c1a2df0d69f73126d442741",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 247375,
+   "institution": 2,
+   "subnet": 70,
+   "raw_sha256": "10709c68b47d81ee7ef8e5deefa3c99f793f0287c730bbd3354eb535de87dfd2",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 307016,
+   "institution": 2,
+   "subnet": 106,
+   "raw_sha256": "0ea2164df2fff879b93692a76e0c4628083f8ae066fe623a2babe2dd12b08dbf",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 314121,
+   "institution": 57,
+   "subnet": 242,
+   "raw_sha256": "5e085f28ae1fc1fdbb67021231e74ee5a63b8f18b964fa885df6690b31b028e8",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 282513,
+   "institution": 57,
+   "subnet": 242,
+   "raw_sha256": "d8c9966f5261f8716fc86f04644ae8ef035629b73f00d41f06cda38f3a7f0781",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 654644,
+   "institution": 2,
+   "subnet": 30,
+   "raw_sha256": "3e8a8ddd8fb22143e74ad4c07b102ed8e8e1f1db2a9584c7b387d32026c26bc1",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 749697,
+   "institution": 2,
+   "subnet": 117,
+   "raw_sha256": "55e6456f5baed5b436d3ae9dadcce3905bbd9d83c32711f57efa1ab21b49a675",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 112756,
+   "institution": 0,
+   "subnet": 6,
+   "raw_sha256": "ab64141c84c507cdf7bea75e938cc83672850fdcd8c47f6bdef18d8c30f4b8fd",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 300972,
+   "institution": 2,
+   "subnet": 36,
+   "raw_sha256": "e3806a3a8bf8b77b891bc4e6173c209894099146f866d7f481045bb0ec6f85dc",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 349005,
+   "institution": 2,
+   "subnet": 120,
+   "raw_sha256": "05ef6013c098d013d222fb8cd11ce7738fbd7c0df385206c077eee6d76158a3b",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 300485,
+   "institution": 0,
+   "subnet": 6,
+   "raw_sha256": "37e381c782f945fb33c7221db089d504da8071deae3e3ec76134cd61d284a67b",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 646226,
+   "institution": 57,
+   "subnet": 242,
+   "raw_sha256": "0255c12f05394a05adafea7bd4c2fa3483af8126b41ff449cadd5193fb7ac713",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 7551,
+   "institution": 3,
+   "subnet": 126,
+   "raw_sha256": "d13251faffb2f537e8a8df0ee7a39272f9c6981bad086973e6a8db4b38c58b84",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 724495,
+   "institution": 0,
+   "subnet": 6,
+   "raw_sha256": "90ef537e808378d5617010873033ac42e370045b9b9675d495b555e153727d9b",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 320342,
+   "institution": 2,
+   "subnet": 25,
+   "raw_sha256": "396c4e8970017377279bc3bf7d88231f35595e901c5f37a7eef3e01e5bc1c669",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 36142,
+   "institution": 2,
+   "subnet": 107,
+   "raw_sha256": "eb1717ae292b93f31bc6ae0ed7e10aee2ff728446b8496d8afa9f54e58c055c9",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 189264,
+   "institution": 3,
+   "subnet": 126,
+   "raw_sha256": "21d43e3108adcc98388fda2e6bef5d9e05568026a368e7fd350838e7327bb1fa",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 21932,
+   "institution": 2,
+   "subnet": 107,
+   "raw_sha256": "51a50f9947baf516be2568090ce5c1a3f9a0c2b4428edbd05f3976726e434c81",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 19326,
+   "institution": 3,
+   "subnet": 126,
+   "raw_sha256": "0cca8ebdf8397ccafb66f080ddee4d7773a114e30b4fbfb0fd75a4ded147de6f",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 420522,
+   "institution": 3,
+   "subnet": 126,
+   "raw_sha256": "7a84911556849723c7c3c9c8fb1322b4809cd9e83a6ad4a11443e86470b2b025",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 151908,
+   "institution": 0,
+   "subnet": 0,
+   "raw_sha256": "8f9c5e0a7f4da96374a6c40fe7cd4dc4c0f1f5ba1fd1ecc2fc98a1ccd87365cd",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 539225,
+   "institution": 56,
+   "subnet": 241,
+   "raw_sha256": "3a9c6bc101cb79e259650a480f0b277cf0bb37b15d692a660550761bcbd764cd",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 357536,
+   "institution": 49,
+   "subnet": 206,
+   "raw_sha256": "b32b3a6400d03afda7e28a302306ad211c70cbae10519bc82424fd8e0292ecf7",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 5285,
+   "institution": 56,
+   "subnet": 241,
+   "raw_sha256": "9e1301cfd3cc9f99e4f632127de933fdbcb91328b4a4d9de93c9e13918f8ef0b",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 154861,
+   "institution": 49,
+   "subnet": 206,
+   "raw_sha256": "c42ce0b08749e9da78caf8451f3e5fffe1e6567e28550533bc86e118ae82fbe0",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 53717,
+   "institution": 0,
+   "subnet": 10,
+   "raw_sha256": "1fd0645048615de30e31b3ebd385584db10d27b175706a4a49b94ceabfeba005",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 543675,
+   "institution": 0,
+   "subnet": 0,
+   "raw_sha256": "d895c6aa6bd2238353084ee261bd67e00618291319a2d27b6826b136b2fe7fcc",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 150256,
+   "institution": 56,
+   "subnet": 241,
+   "raw_sha256": "94fdfbfe80a6b8934a79860246589ce20b15355c867b55c0576e4bfa261c8e6c",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 150673,
+   "institution": 0,
+   "subnet": 0,
+   "raw_sha256": "93b6446a277d90929e160e5289e8b1f563d4ead8200a113fb1367cc3274de8c8",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 153011,
+   "institution": 56,
+   "subnet": 241,
+   "raw_sha256": "87e1a3a22dc4ed330df665daacba0e997a72ecbe074defa785c36e4979fda9cf",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 297172,
+   "institution": 0,
+   "subnet": 0,
+   "raw_sha256": "043ff01cf17d366a1e596be25b22e34a12d6a4fe3ac8e49ccecc500da223fe1c",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 39975,
+   "institution": 49,
+   "subnet": 203,
+   "raw_sha256": "74b84f99f24129c2e908dae71692a8aeafd61633652bf9665364de21062f6f6a",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 391660,
+   "institution": 0,
+   "subnet": 13,
+   "raw_sha256": "75d6d0b5d8a1372e9ef9fa6e202045b076d75e8ea51e9e70f2ab0d756b14c121",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 264009,
+   "institution": 0,
+   "subnet": 0,
+   "raw_sha256": "c9d0cf254bc34651aa7790652ebb9ac30606a97e9913043528a50041a5fb1afb",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 24980,
+   "institution": 49,
+   "subnet": 208,
+   "raw_sha256": "0bf71105db0f1849679479cdfe7b11fffcd55cef26d3a5091cf4e9e445e32697",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 202296,
+   "institution": 146,
+   "subnet": 377,
+   "raw_sha256": "1aa355071012cea16f85727a99cab3ced8f77ab42c1cb2b597b85fc2697b3b8d",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 192181,
+   "institution": 49,
+   "subnet": 205,
+   "raw_sha256": "2cc139c665400dcba67bebdccdeab2a31a0e17580c154f3d0d5b7567b3620a01",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 16119,
+   "institution": 0,
+   "subnet": 10,
+   "raw_sha256": "6625e280406741d93599acc01211aced8b73b95d3b3e5dc6ff2619dbbf4cb607",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 44827,
+   "institution": 49,
+   "subnet": 206,
+   "raw_sha256": "27b3944807b5f3cc554005b9d07828c2615af6f46766673d918a70a14d9c391a",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 50306,
+   "institution": 0,
+   "subnet": 7,
+   "raw_sha256": "099e4bbe2bc0869c2bd663f64973c20698ce020b7b83816f9c446c8223fc295b",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 180605,
+   "institution": 49,
+   "subnet": 203,
+   "raw_sha256": "28e278d488282250298edaf19f83f2061fc6016879c9c01f506a1c2badc643fa",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 79470,
+   "institution": 0,
+   "subnet": 10,
+   "raw_sha256": "ceff17ca70e07289009f4959ae9f2a12bba7b189018fa23254568accc345f418",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 239074,
+   "institution": 49,
+   "subnet": 203,
+   "raw_sha256": "c09006261182cfe9723ae4ebed4514d50214819378f8e3e6e5d8604e6ebe0609",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 79794,
+   "institution": 49,
+   "subnet": 206,
+   "raw_sha256": "e0b8e9b63354ca509a853ca55b753072f7f933cd9398bd980d9b8946f3090221",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 204008,
+   "institution": 51,
+   "subnet": 214,
+   "raw_sha256": "faec16042624e1dd2392dbc0be47347124f1ae6e6146640e53ff1a02a802f3f6",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 167501,
+   "institution": 49,
+   "subnet": 206,
+   "raw_sha256": "f80c70abf0b6cc68ab7a028342a8019fbd1215d2ba30f69d316e8b6fd050c81d",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 20369,
+   "institution": 49,
+   "subnet": 206,
+   "raw_sha256": "73375ed47132f59c28e5e371e66a18303cfc86134947ad68677c5ac001dddeeb",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 75127,
+   "institution": 49,
+   "subnet": 203,
+   "raw_sha256": "00a4d01cf81cd274882e2b93c6cd7b3a0e140f42fab776559b853e61aeb72970",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 29114,
+   "institution": 49,
+   "subnet": 203,
+   "raw_sha256": "1b46fd2dbbe0dc478da18240cd949d6e08e7fe3cdd9e341e6ee475692b2ade48",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 12007,
+   "institution": 0,
+   "subnet": 7,
+   "raw_sha256": "5a3374080415c1d90c49588fb8bddf74b6ebb0d15c69995b829a94c021a3436c",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 109963,
+   "institution": 0,
+   "subnet": 15,
+   "raw_sha256": "50d0532bf6845ed36a3b1350d7014b5c207c6457e77ea5d599d6d135aa19bc9c",
+   "raw_matches_cache_train_vala": true
+  },
+  {
+   "id": 129436,
+   "institution": 0,
+   "subnet": 7,
+   "raw_sha256": "ec8bf9056a1a34042479adf0aea0b3743422d9e97bd6824a5ee1e0d98f6b7ac0",
+   "raw_matches_cache_train_vala": true
+  }
+ ],
+ "removed_unreadable": [],
+ "raw_reread": {
+  "missing": [],
+  "hourly_part_ended": true,
+  "compressed_bytes_read_for_members": 9627351040,
+  "seconds_members": 101.0,
+  "seconds_total_with_hash": 102.5,
+  "archive_sha256": "c630f39ea76cc0c7d9cd94195c6b4cd5c5f8612390b38908f0a09abfe366b6b0"
+ },
+ "inputs_sha256": {
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/fresh_cells/cache/cesnet_ipfull_admissible_hourly.parquet": "cdb76072908a73cd9fd0ef0721015c05112cb8212d18363e2e937468e44606a3",
+  "/home/ege/Desktop/zaman-serisi-yayin/data/raw/cesnet_ts24_extra/ids_relationship.csv": "559f99f3cbe0eedf24ba3926aeae0fd88172c2ea62ef7b2327a1888ecb1516bd",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/fresh_cells/cache/cesnet_institutions_hourly.parquet": "98c1ba22ce56b0606ed82e1df5f6a336a42d8963aad0bdc74a0e7e599218c6a6",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/fresh_cells/cache/cesnet_subnets_hourly.parquet": "4b1a292023e2e445997deeff3e6107cb822f7c065239f18b3a0bf4c2e43f3461",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/fresh_cells/cache/cesnet_ips_hourly.parquet": "59ed2ff5bcac7e991a0d500fbfa4978dd0bd71b63b3f1bc7fd616b08ee3800f6",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/fresh_cells/reserved_series.json": "8853fa06622f5ba9365f6d377b49747d5f4c76fba4dbd1fce1c9c30cd28da3e6",
+  "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round10/scan10_info.json": "33e5375270f3e0b9b62fcf5b3c5e4bebfafac785844b607b35d6d5977c501e01",
+  "use_list_files": {
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_fm/pool_afm_manifest.json": "3c94a6bc08c82239978c800dc1f1a28f8c0a5aed350a15fbb74d06c42e4e0270",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_fm10/pool_afm10_manifest.json": "ff3cb1983f5d7f9bf85ddaee161e6ea6ede0133e40b55559200a72802d8e58e7",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_fm4/pool_afm4_manifest.json": "1a1c2f0217619c9f2f8b9340f3565ad1e03b32eef4d784eea340e9fedfcf8974",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_fm5/pool_afm5_manifest.json": "2c749aed8d586e64d710589106b7673df104df0eebb4a129bf6613ba458dbb82",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_fm6/pool_afm6_manifest.json": "e690c3885a1231a3c68aeb0817f1f86f48113ec98cceb9d9d789157e5477e272",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_fm7/pool_afm7_manifest.json": "152426679dac72d88675df02267f6ff9e39c04d3a6f3cda7e0719cdbda787f2e",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_fm8/pool_afm8_manifest.json": "7fb05795879a245063ad0665e430b427c1b59f13f74538df70d544d50fca9100",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_fm9/pool_afm9_manifest.json": "0dfd7d7aa6d9a546c1aad3f0395f5ffb3d802581300ec85ce50e11e571b05f6b",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_q1/pool_aq1.json": "a2f7c45ac4c19211011ec72a64b680783958930447de55eb9335993c01a6d3a9",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_q1/pool_aq1_manifest.json": "1f7cb9f6df138d464c71880c3882abf38ff8cfcb52f2257695346194e4763d5c",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_q1/pool_pilot.json": "0c69bfd0625bc3d83b4c30addb0b5cb8d53c4c61c6682c74602e8daca90f363d",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/a_sota/pool_asota_manifest.json": "1c3737668343ca55872c4bc82cc50e931d17769d4e653bf5c87ccc82e8ecae20",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/lift/pool_lift_counts.json": "c73d8e831fa93979e2f3555a4b366d1a82075e283f5a0b7e1779c72ef688ae33",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/lift/pool_lift_ids.json": "cfac32ef4a5aeddffeb46acedc54d590b8c22fe28888c53a98202e1d9f46cb67",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-10-18/paper_a/lift_repair/pool_repair_ids.json": "3b05b0fee91483da0461f550e5b7567ca6c661877c0be565ac43589c65b3e22a",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-11-01/paper_a/eqfm2/pool_eqfm2.json": "681c06a23bdedcc0d95517bcbc29b369f14ac068983e08e461b036dc6dc43e43",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-11-01/paper_a/eqfm2/pool_eqfm2_counts.json": "5a282153cf92e80026709a82222c9a5b7038846acaa02a6fd8a430f43e8e8110",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-11-01/paper_a/eqfm2/pool_eqfm2_manifest.json": "a996f27873bb00e4268ba2f40851696d63c4828052c63c1971ce155ab327ba79",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-11-01/paper_a/eqfm2/pool_eqfm2_r.json": "f5fa0deafff0613448f41be0c1bcf5c6ef330d38f2901c3b1ddf4b5cd448fb20",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/audit_2026-11-01/paper_a/eqfm2/pool_eqfm2_r_manifest.json": "bd0e263e0164002f04916751784ef7962e56ad1c81c814ab7443ad3962ff9a82",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/fresh_cells/partition_F.json": "f39e8c16789e733bcb85dc1c3b1e16586ceed6f936529f050a2a6f8e80646df6",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/fresh_cells/pool4_manifest.json": "7988ca52a7c3639558168b3aa1df22c5ad6fcb457761c2f036814aaf4d1aa2e8",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/fresh_cells/pool5_manifest.json": "80dbdaf63c9867a8da89ca34c875b0777632548a7f61a72fd51997a16828cede",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/fresh_cells/pool_manifest.json": "f938864f0c688c16803aa87bda69f4f3a22eddb5a08e41765be811fc29aaa03b",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/fresh_cells/reserved_series.json": "8853fa06622f5ba9365f6d377b49747d5f4c76fba4dbd1fce1c9c30cd28da3e6",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round10/pool10_manifest.json": "dae9794889107f5489999feac7a2d84a5ee342e70a41b49075739139c8ef7225",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round10/reserved_round10.json": "b65585eecfbdcd6778686c2eeef468dcf12bc9dbd5fcbe171b57fef351705797",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round11/pool11_manifest.json": "a223d2a130eb221f0610de7b527e09449b576d98a5d8a32b4fcd7277c365e495",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round11/reserved_round11.json": "864864e2e9149e4f438beeb94157a0d9697071ac2420acc0986e9b27acd6d556",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round12/pool12_manifest.json": "a761330fb9435341643bee80628f20c5e7a78388365f13e1b5b6d4b29b9d4153",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round12/reserved_round12.json": "e03cfd68ea1432c31c4168b46131c892d06edf3dd5d110dc609e03830f9354e2",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round13/pool13_manifest.json": "dab7b8b3c3cb906d12409fde1fa82a1d9bbcbc7cba39b172c13aeedcc223b668",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round13/reserved_round13.json": "8acc6f9bb3fde1cf8ab9954184351886da063a4974dd0e1e607aad9ad65d78d6",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round6/pool6_manifest.json": "46757dcba4b7e748972f3adc5b22840436cb721e64ecb1c262e6763f3ac1db86",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round6/reserved_round6_M.json": "11d6a77079252b5cf7bb4a6f821afbeb43ca7ce60fc6e070db4f45e65d19a314",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round7/pool7_manifest.json": "f89b0ef26fa86759f41e7bf51b70392a741ab5ecb37201cac6a69323ed4d05d0",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round7/reserved_round7.json": "ec415961f1248df2b445815be9d80621497bf2f36b4c6840517603795ce34857",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round8/pool8_manifest.json": "4c6171f934162882641e9c15de88d840dd3dbe84d698e3112f30b718ebc32141",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round8/reserved_round8.json": "c1580889ba62cf47d136b783e0d891f1de3a0aef9ae3cd4e04019849557e2203",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round9/pool9_manifest.json": "d244fea430fb3e8e0c58b461acd46bc30ed935470715f0d003a614144e4ea35f",
+   "/home/ege/Desktop/zaman-serisi-yayin/experiments/repair_2026-10-12/round9/reserved_round9.json": "29d475de527f06d2559ec6600cf61ddd627d9ded1810c51f282a5265bfce2809",
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_a/contract/POOL_EQFM2_IDS.json": "4e34c4fd3ee772fd13caf04f097c268aace7d58b79c11389bf99b4a2c926a1ee",
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_a/contract/POOL_ESOTA_IDS.json": "63d434fabce027397c8e55b9234b9746ad1710e9403ef2a73766e0e4a8bed315",
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_a/contract/POOL_LIFT_IDS.json": "cfac32ef4a5aeddffeb46acedc54d590b8c22fe28888c53a98202e1d9f46cb67",
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_a/contract/POOL_LIFT_R1_IDS.json": "3b05b0fee91483da0461f550e5b7567ca6c661877c0be565ac43589c65b3e22a",
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/contract/POOL_FG6_IDS.json": "bf058576324bc0cf70efd73aba93a0f55ea254ed018270fa7f797d18c06effda",
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/contract/POOL_FGSOTA_IDS.json": "99e4f2efaf9bd6f9c83e4433b6931d0936bb872bae24d89254685066d3354ecc",
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair15/pool_f15.json": "9ad905976eafce71200d771af6013acdcbe69195d8fe44936d01c56e155250c6",
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair19/pool_f19.json": "1e8314da279548d1770ca4e5a375276f73070fa10f3733b59933a94b06e7cf0d",
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair19/used_ids_r19.json": "d0cf87e6f2c1ab07fbe012bce91dc93ed6d36b8ef44982ad95e622c2b37ebdb0",
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair19/used_ids_r19_build.json": "7838eb683435f98d8efaf16fb667849b9698afe800ed9a6379072fdf59d5c9df",
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair22/pool_f22.json": "b434c832e10cf7e33544c94d69d7815f35ab9661a5bf84764dbf027bb09f1250",
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair22/used_ids_r22_build.json": "b94fc1fc28688233fb282fda849b1820a21443c1d1baab0e1f9f9a60d28f009a",
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair23/pool_f23.json": "07b33caf44133dfcab0d1bf786982376ee8109e6b3fbe57d16009ba39365c47f",
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair23/used_ids_r23_build.json": "0bd9e36c9d5ac0c01065e919f478a51d7fdf2d65891a76c8ce1340037d126520",
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair7/pool_f7.json": "1cfd3b63e56354966400647558c0234cce07bbde0fd6b13c2ca9c171b0c824dd",
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair7/reserved_round7_F.json": "35ea18be97af065c113e42505ab3359e7c47ba879136466c7bf1eafe6b1e399a",
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_f/repair8/pool_f8.json": "39059bb2a6a0179573c563ee8a8319e5e15b4071442873edee68d9a29d451a09",
+   "/home/ege/Desktop/zaman-serisi-yayin/submission/paper_fg_trust/results/raw_g/g2/pooled.json": "67c29e3ab8c2d96dd8b94dcbce491c61ddf2790c29b32ac69eb6b8b1a9e898d7"
+  },
+  "/home/ege/Desktop/zaman-serisi-yayin/data/raw/cesnet_ts24_extra/ip_full_head/ip_full_head_11000000000.tar.gz": "c630f39ea76cc0c7d9cd94195c6b4cd5c5f8612390b38908f0a09abfe366b6b0"
+ },
+ "manifest_sha256": "979fc440e4a2531d0be06a6b9f98c3116f6ed5df77c3fd37b456467c9e9912cf",
+ "unused_check_sha256": "1974af270b0f3732e85a86c5e9d9a567601dc9c5682a912d40587939d2394437"
+}

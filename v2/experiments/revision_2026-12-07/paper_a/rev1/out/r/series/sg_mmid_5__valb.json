@@ -1,0 +1,8 @@
+{
+ "cut_after": "valb",
+ "freq": "10min",
+ "id": 200005,
+ "n": 2016,
+ "sha256": "0ff567cf5c6af5bbc8dfc82d4aa6008b80cbce8c450c142c23ee08e047bebf0a",
+ "start": "2000-01-01 00:00:00"
+}

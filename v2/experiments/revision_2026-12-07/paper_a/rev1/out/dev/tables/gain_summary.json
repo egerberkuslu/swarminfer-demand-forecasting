@@ -1,0 +1,11 @@
+{
+ "bootstrap": {
+  "blocks": "24 main, h and 2h sensitivities (D1)",
+  "level": 0.95,
+  "n": 10000
+ },
+ "cells": 25,
+ "cells_weight_nonzero": 18,
+ "mean_G_all": -0.08220328391922685,
+ "mean_G_nonzero": -0.11417122766559161
+}

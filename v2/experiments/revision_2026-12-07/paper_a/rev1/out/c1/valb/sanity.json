@@ -1,0 +1,66 @@
+{
+ "E1": {
+  "K3_shrinkage_toward_train_mean": {
+   "clusters": 10,
+   "df": 6.124457308248915,
+   "hi": 2.493824482358971,
+   "level": 0.975,
+   "lo": -6.023171218223178,
+   "lo_not_above_0": true,
+   "mean": -1.7646733679321032,
+   "median_weight": 0.023237598000740885,
+   "median_weight_at_most_0.05": true,
+   "n": 92,
+   "p": 0.2664901708027102,
+   "se": 1.4435633384988085
+  },
+  "K4": {
+   "clusters": 10,
+   "df": 6.124457308248915,
+   "hi": 0.019360813882883438,
+   "level": 0.975,
+   "lo": -0.47622608662064425,
+   "lo_not_above_0": true,
+   "mean": -0.22843263636888042,
+   "median_weight": 0.0,
+   "median_weight_at_most_0.05": true,
+   "n": 92,
+   "p": 0.03395984093058317,
+   "se": 0.0839980558588576,
+   "verdict": "PASS"
+  }
+ },
+ "E2": {
+  "K3_shrinkage_toward_train_mean": {
+   "clusters": 10,
+   "df": 6.124457308248915,
+   "hi": -0.029884260112077843,
+   "level": 0.975,
+   "lo": -0.5400401813789375,
+   "lo_not_above_0": true,
+   "mean": -0.28496222074550764,
+   "median_weight": 0.020172502451607257,
+   "median_weight_at_most_0.05": true,
+   "n": 92,
+   "p": 0.016011113529559726,
+   "se": 0.08646738952898453
+  },
+  "K4": {
+   "clusters": 10,
+   "df": 6.124457308248915,
+   "hi": -0.01569017652888499,
+   "level": 0.975,
+   "lo": -0.3243179511890317,
+   "lo_not_above_0": true,
+   "mean": -0.17000406385895833,
+   "median_weight": 0.0,
+   "median_weight_at_most_0.05": true,
+   "n": 92,
+   "p": 0.016965195016392293,
+   "se": 0.05230996426491177,
+   "verdict": "PASS"
+  }
+ },
+ "registration": "REPAIR_PREREG_REV1.md 5.6 with DEVIATIONS_REV1.md D10 (verdict on K4)",
+ "verdict": "PASS"
+}

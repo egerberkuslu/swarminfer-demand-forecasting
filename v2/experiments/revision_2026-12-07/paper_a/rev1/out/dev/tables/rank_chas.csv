@@ -1,0 +1,26 @@
+trace,h,dec,rank_chas,n_models,n_models_registered,note
+abilene,1,dec,15,30,30,
+abilene,3,dec,13,30,30,
+abilene,6,dec,8,30,30,
+abilene,12,dec,10,30,30,
+abilene,24,dec,11,30,30,
+cesnet,1,dec,7,30,30,
+cesnet,3,dec,8,30,30,
+cesnet,6,dec,6,30,30,
+cesnet,12,dec,6,30,30,
+cesnet,24,dec,7,30,30,
+geant,1,dec,6,29,29,ttm_zs not run (D9: TTM takes exactly 512 points; GEANT windows have 168 to 511)
+geant,3,dec,6,29,29,ttm_zs not run (D9: TTM takes exactly 512 points; GEANT windows have 168 to 511)
+geant,6,dec,2,29,29,ttm_zs not run (D9: TTM takes exactly 512 points; GEANT windows have 168 to 511)
+geant,12,dec,1,29,29,ttm_zs not run (D9: TTM takes exactly 512 points; GEANT windows have 168 to 511)
+geant,24,dec,1,29,29,ttm_zs not run (D9: TTM takes exactly 512 points; GEANT windows have 168 to 511)
+nab_aws_cpu,1,dec,6,30,30,
+nab_aws_cpu,3,dec,7,30,30,
+nab_aws_cpu,6,dec,5,30,30,
+nab_aws_cpu,12,dec,5,30,30,
+nab_aws_cpu,24,dec,15,30,30,
+nab_twitter,1,dec,2,30,30,
+nab_twitter,3,dec,2,30,30,
+nab_twitter,6,dec,2,30,30,
+nab_twitter,12,dec,4,30,30,
+nab_twitter,24,dec,4,30,30,

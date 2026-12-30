@@ -1,16 +1,16 @@
-# CHA-S — Cross-Domain Hybrid Forecasting with Closed-Form Mixture Recovery for Networked AI Workloads
+# CHA-S: Time Series Foundation Models for Network Traffic and AI Inference Workload Forecasting
 
 Reference implementation, experiment drivers, configuration, and execution
 provenance for the manuscript
 
-> **Cross-Domain Hybrid Forecasting with Closed-Form Mixture Recovery for Networked AI Workloads**
-> Ege Erberk Uslu (ORCID 0000-0001-9119-8574), Orhan Dağdeviren (ORCID 0000-0001-8789-5086)
-> Department of Computer Engineering, Ege University, İzmir, Türkiye
+> **Time Series Foundation Models for Network Traffic and AI Inference Workload Forecasting: CHA-S, a Closed-Form Horizon-Adaptive Mixture With Classical Decomposition**
+> Ege Erberk Uslu (ORCID 0000-0001-9119-8574), Umut Can Çabuk (ORCID 0000-0002-5166-4670), Orhan Dağdeviren (ORCID 0000-0001-8789-5086)
+> Ege University, İzmir, Türkiye, and California State University San Marcos, USA
 > Manuscript not yet published.
 
 **Code repository:** <https://github.com/egerberkuslu/swarminfer-demand-forecasting>
 **Large artifacts (checkpoints, predictions, metrics):** release v1.0.0 on the same repository's Releases page.  
-**Corrected analysis (v2):** see [`v2/README.md`](v2/README.md) and release v2.0.0; v1.0.0 is the first version.  
+**Corrected analysis (v2):** see [`v2/README.md`](v2/README.md) and release v2.0.0; v1.0.0 is the first version, under the earlier title *Cross-Domain Hybrid Forecasting with Closed-Form Mixture Recovery for Networked AI Workloads*.  
 **Pre-registered repair rounds 1 to 7 (v2.1.0):** see [`v2/experiments/repair_2026-10-12/README.md`](v2/experiments/repair_2026-10-12/README.md), the reproduction section below and [`CHANGELOG.md`](CHANGELOG.md).  
 **Registered confirmation and serving rounds (v2.2.0):** see [`v2/experiments/revision_2026-12-07/README.md`](v2/experiments/revision_2026-12-07/README.md). These rounds carry the registered decisions of the current manuscript.
 
@@ -342,9 +342,10 @@ code, please cite the paper:
 
 ```bibtex
 @article{uslu2026chas,
-  author  = {Uslu, Ege Erberk and Da{\u{g}}deviren, Orhan},
-  title   = {Cross-Domain Hybrid Forecasting with Closed-Form Mixture
-             Recovery for Networked {AI} Workloads},
+  author  = {Uslu, Ege Erberk and {\c{C}}abuk, Umut Can and Da{\u{g}}deviren, Orhan},
+  title   = {Time Series Foundation Models for Network Traffic and {AI} Inference
+             Workload Forecasting: {CHA-S}, a Closed-Form Horizon-Adaptive
+             Mixture With Classical Decomposition},
   year    = {2026},
   note    = {Manuscript not yet published},
   url     = {https://github.com/egerberkuslu/swarminfer-demand-forecasting}

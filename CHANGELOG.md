@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Updates the title and the author list of the manuscript in `README.md` and `CITATION.cff`.
+
 ## v2.2.0
 
 - Adds `v2/experiments/revision_2026-12-07/`: code, tests, frozen selections, series pools and result tables of the registered confirmation round (92 CESNET-TimeSeries24 series) and the registered serving round (60 ServeGen series), with the descriptive development grid and AI inference traces.
